@@ -45,4 +45,4 @@ __EDITOReditableProps(Bunny, [ //list of editable properties
 Типы редактируемых полей
 ------------------------
 
-Number - числовое свойство
+(#Number)Number - числовое свойство
