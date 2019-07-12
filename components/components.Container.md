@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/container.png) Container
 ===================================================================
 
-**Container** - самый простой компонент в Thing-Editor. Container - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Container.html/)
+**Container** - самый простой компонент в Thing-Editor. Container - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Container.html)
 
 Container невидим на экране, и используется для объединения других компонентов в группы (слои).
 
@@ -90,4 +90,4 @@ _____________________________________________
 ----------------------------
 [Компоненты](Components-Overview),
 [Редактируемые поля](Fields-Overview),
-[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html/)
+[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)
