@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/img/tree/container.png) Container
+[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/container.png) Container
 ===================================================================
 
 *Container* - самый простой компонент в Thing-Editor. Container - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Container.html/)
