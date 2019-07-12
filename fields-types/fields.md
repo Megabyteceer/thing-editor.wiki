@@ -1,8 +1,10 @@
 Редактируемые поля
 ==================
 
-Каждый компонент в Thnig-Editor имеет свой список редактируемых полей, отображаемых в окне
-![Редакторе свойств](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/help/properties.jpg)) [Properties]()
+Каждый компонент в Thnig-Editor имеет свой список редактируемых полей, отображаемых в окне [Properties]()
+
+![Редакторе свойств](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/help/properties.jpg)) 
+
 
 Для того, чтобы свойство компонента стало видимым в редакторе свойств, необходимо добавить описание (мета-данные) этого свойства.
 Простейшее описание свойства можно найти в компоненте ['Bunny'](https://github.com/Megabyteceer/thing-project-example/blob/master/src/game-objects/bunny.js) всамом низу.
