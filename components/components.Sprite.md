@@ -1,11 +1,13 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/sprite.png) Sprite
 ===================================================================
 
-Унаследуется от [Container](components.Container.md), и включает в себя все его свойства.
+Унаследуется от [Container](components.Container), и включает в себя все его свойства.
 
 **Sprite** - видимый на игровом экране статический объект (картинка). Sprite - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Sprite.html)
 
 Thing-Editor расширяет стандартный pixi Sprite несколькоми свойствами, для его совместимости с редактором свойств.
+
+По умолчанию, опорная точка (pivot) спрайта находится в левом верхнем углу. Для того чтобы переместить опорную точку ис пользуйте его редактируемые свойства pivot.x, pivot.y, унаследованные от Container.
 
 Редактируемые свойства:
 ------------------------
@@ -50,7 +52,7 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[сойства унаследованные от Container](components.Container.md#name)
-[Компоненты](Components-Overview.md),
-[Редактируемые поля](Fields-Overview.md),
+[сойства унаследованные от Container](components.Container#name)
+[Компоненты](Components-Overview),
+[Редактируемые поля](Fields-Overview),
 [PIXI.js Sprite](https://pixijs.download/dev/docs/PIXI.Sprite.html)

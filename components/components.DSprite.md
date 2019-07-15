@@ -1,9 +1,9 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/sprite.png) Sprite
+[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/dsprite.png) Sprite
 ===================================================================
 
-Унаследуется от [Sprite](components.Sprite.md), и включает в себя все его свойства.
+Унаследуется от [Sprite](components.Sprite), и включает в себя все его свойства.
 
-**Sprite** - видимый на игровом экране статический объект (картинка). Sprite - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Sprite.html)
+**DSprite** - динамический спайт.  Этот компонент имеет свойства скорости для x, y и rotation.
 
 Thing-Editor расширяет стандартный pixi Sprite несколькоми свойствами, для его совместимости с редактором свойств.
 
@@ -50,7 +50,7 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[сойства унаследованные от Container](components.Container.md#name)
-[Компоненты](Components-Overview.md),
-[Редактируемые поля](Fields-Overview.md),
+[сойства унаследованные от Container](components.Container#name)
+[Компоненты](Components-Overview),
+[Редактируемые поля](Fields-Overview),
 [PIXI.js Sprite](https://pixijs.download/dev/docs/PIXI.Sprite.html)
