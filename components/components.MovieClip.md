@@ -39,7 +39,6 @@ ______________________________________________
 > Важно заметить, что не смотря на то, что описание метода *gotoLabelRecursive()* находится в данном разделе, физически это метод находится в компоненте [Container](components.Container#) и
 
 ______________________________________________
-<a href="#haslabel">-</a>
 ### hasLabel (*labelName* : [String](Fields-Overview#String))
 Возвращаемое значение: [String](Fields-Overview#Boolean)
 
