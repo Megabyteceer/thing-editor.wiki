@@ -88,6 +88,6 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[Компоненты](Components-Overview),
-[Редактируемые поля](Fields-Overview),
+[Компоненты](Components-Overview.md),
+[Редактируемые поля](Fields-Overview.md),
 [PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)
