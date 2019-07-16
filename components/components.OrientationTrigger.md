@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/orientation-trigger.png) OrientationTrigger
 ===================================================================
 
-Унаследуется от [Container](components.Container), и включает в себя все его свойства.
+Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
 Thing-Editor поддерживает создание игр, работающих в портретном и ландшавтном режиме (см. [настройки проекта, ориентация и размеры экрана.](), с автоматическим переключением между этими режимами. **OrientationTrigger** - контейнер, который переключает свое положение, в зависимости от текущей ориентации экрана.
 Свойства, для которых реализовано переключение режима: *x, y, alpha, rotation, scaleX, scaleY*.

@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/label.png) Label
 ===================================================================
 
-Унаследуется от [Text](components.Text), и включает в себя все его свойства, кроме *image*.
+Наследуется от [Text](components.Text), и включает в себя все его свойства, кроме *image*.
 
 **Label** (Метка) - компонент, позволяющий отобразить значение некоторой javascript переменной в виде текста на экране.
 

@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/sprite.png) Sprite
 ===================================================================
 
-Унаследуется от [Container](components.Container), и включает в себя все его свойства.
+Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
 **Sprite** - видимый на игровом экране статический объект (картинка). Sprite - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Sprite.html)
 

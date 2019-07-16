@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/click-outside.png) ClickOutsideTrigger
 ===================================================================
 
-Унаследуется от [Container](components.Container), и включает в себя все его свойства.
+Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
 **ClickOutsideTrigger** - компонет, который позволяет отследить нажатие за пределами контейнера. Этот компонет полезен для автоматического сворачивания выдвигающихся панелей интерфейса, скрытия подсказок. Дочтаточно обернуть объект, клик за пределами которого нужно отследить в этот компонет.
 

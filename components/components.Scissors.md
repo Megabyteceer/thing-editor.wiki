@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scissor.png) Scissors
 ===================================================================
 
-Унаследуется от [Container](components.Container), и включает в себя все его свойства.
+Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
 **Scissors** - компонент, позволяющий обрезать видимую область контейнера в форме прямоугольника.
 

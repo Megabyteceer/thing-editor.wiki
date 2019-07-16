@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/trigger.png) Trigger
 ===================================================================
 
-Унаследуется от [Container](components.Container), и включает в себя все его свойства.
+Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
 **Trigger** - часто используемый, мощный инструмент Thing-Editor, который позволяет включать/выключать элементы игрового экрана, с настраиваемым эффектом анимации, и привязкой к некоторой переменной javascript. Триггер выступает как контейнер для объектов, которые нужно выключать/включать.
 

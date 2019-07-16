@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/button.png) Button
 ===================================================================
 
-Унаследуется от [DSprite](components.DSprite), и включает в себя все его свойства.
+Наследуется от [DSprite](components.DSprite), и включает в себя все его свойства.
 
 **Button** - простой кликабельный компонент игрового интерфейса, обеспечивающий взаимодействие с игроком.
 

@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/text.png) Text
 ===================================================================
 
-Унаследуется от [Sprite](components.Sprite), и включает в себя все его свойства, кроме *image*.
+Наследуется от [Sprite](components.Sprite), и включает в себя все его свойства, кроме *image*.
 
 **Text** - статический, видимый на игровом экране текст, использующий шрифт браузера. Text - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Text.html)
 

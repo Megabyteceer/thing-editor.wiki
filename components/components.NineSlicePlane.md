@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/slice9.png) NineSlicePlane
 ===================================================================
 
-Унаследуется от [Sprite](components.Sprite), и включает в себя все его свойства.
+Наследуется от [Sprite](components.Sprite), и включает в себя все его свойства.
 
 **NineSlicePlane** - компонет, который позволяет растягивать изображение, сохраняя пропорции углов и краев изображения. Компонет напрямую импортируется из [pixi.js](https://pixijs.download/dev/docs/PIXI.NineSlicePlane.html)
 

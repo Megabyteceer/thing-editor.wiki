@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/shape.png) Shape
 ===================================================================
 
-Унаследуется от [Container](components.Container), и включает в себя все его свойства.
+Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
 **Shape** - компонент, наследующийся от [pixi.js Graphics](https://pixijs.download/dev/docs/PIXI.Graphics.html), позволяющий отображать на экране геометрические фигуры.
 
