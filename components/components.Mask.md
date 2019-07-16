@@ -13,7 +13,5 @@
 
 Связанные темы:
 ----------------------------
-[Свойства, унаследованные от Container](components.Container#name)
-[Компоненты](Components-Overview),
-[Редактируемые поля](Fields-Overview),
-[PIXI.js Sprite](https://pixijs.download/dev/docs/PIXI.Sprite.html)
+[Scissors](components.Scissors),
+[Компоненты](Components-Overview)
