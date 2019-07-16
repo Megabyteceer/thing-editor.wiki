@@ -8,6 +8,7 @@
 Thing-Editor имеет большой спосок встроенных компонентов (Рис. 1), которые могут быть полезны в любой игре.
 
 ![Окно компонентов](img/classes.jpg)
+
 Рис. 1
 
 При необходимости, в зависимости  от жанра разрабатываемой игры, разработчик может добавить свои собственные (custom) компоненты, унаследованные от встроенных компонентов. Custom компонент - это javascript файл расположенный в папке ['game-objects'](https://github.com/Megabyteceer/thing-project-example/tree/master/src/game-objects). Примеры простых компонентов можно найти в тестовом проекте [thing-project-example](https://github.com/Megabyteceer/thing-project-example), который устанавливается вместе с Thing-Editor в [инструкции по установке](/Megabyteceer/thing-editor#installation).
