@@ -97,7 +97,6 @@ _____________________________________________
 Методы:
 ------------------------
 
-______________________________________________
 ### gotoLabelRecursive (*labelName* : [String](Fields-Overview#String))
 
 Метод, тесно связанный с MovieCllip компонентом, поэтому его описание находится в разделе [MovieClip](components.MovieClip#gotolabelrecursive-labelname--string)
