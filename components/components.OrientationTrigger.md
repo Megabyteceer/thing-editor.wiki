@@ -10,12 +10,12 @@ Thing-Editor поддерживает создание игр, работающ�
 Редактируемые свойства:
 ------------------------
 
-### onPortrait
+#### onPortrait
 Тип: [call](Fields-Overview#call)
 
 Поле, позволяющее привязать вызов произвольного метода при переходе сцены в портретный режим см. [Callback редактор]()
 _____________________________________________
-### onLandscape
+#### onLandscape
 Тип: [call](Fields-Overview#call)
 
 Поле, позволяющее привязать вызов произвольного метода при переходе сцены в пейзажный режим см. [Callback редактор]()
@@ -25,11 +25,11 @@ _____________________________________________
 Служебные поля:
 ------------------------
 _____________________________________________
-### Centralise
+#### Centralise
 
 В редакторе свойств - это поле представляет из себя кнопку, для быстрой централизации объекта относительно его дочерних объектов. Добавлено для удобства при редактировании сцены. В javascript это поле не доступно.
 
-#### landscapeX, landscapeY, landscapeAlpha, landscapeScaleX, landscapeScaleY, landscapeR, portraitX, portraitY,portraitAlpha, portraitScaleX, portraitScaleY, portraitR
+##### landscapeX, landscapeY, landscapeAlpha, landscapeScaleX, landscapeScaleY, landscapeR, portraitX, portraitY,portraitAlpha, portraitScaleX, portraitScaleY, portraitR
 
 Служебные поля, доступные в редакторе свойств только для чтения. Хранят портретные и ландшафтные значения для переключаемых полей. Доступ к этим полям из javascript в обычных случаях, не имеет необходимости.
 
