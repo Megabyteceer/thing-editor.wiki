@@ -130,7 +130,7 @@ ______________________________________________
 
 Связанные темы:
 ----------------------------
-[Callback редактор]()
-[Свойства, унаследованные от Container](components.Container#name)
+[Callback редактор](),
+[Свойства, унаследованные от Container](components.Container#name),
 [Редактируемые поля](Fields-Overview)
 
