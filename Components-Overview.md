@@ -11,25 +11,47 @@ Thing-Editor имеет большой спосок встроенных ком�
 
 Рис. 1
 
-При необходимости, в зависимости  от жанра разрабатываемой игры, разработчик может добавить свои собственные (custom) компоненты, унаследованные от встроенных компонентов. Custom компонент - это javascript файл расположенный в папке ['game-objects'](https://github.com/Megabyteceer/thing-project-example/tree/master/src/game-objects). Примеры простых компонентов можно найти в тестовом проекте [thing-project-example](https://github.com/Megabyteceer/thing-project-example), который устанавливается вместе с Thing-Editor в [инструкции по установке](/Megabyteceer/thing-editor#installation).
+При необходимости, в зависимости  от жанра разрабатываемой игры, разработчик может добавить свои собственные (custom) компоненты, унаследованные от встроенных компонентов.
 
 [Подробнее о создании custom компонентов]()
 
+Список стандартных компонентов Thing-Editor:
+--------------------------------------------
 
-Список стандартных компонентов:
-[Container](components.Container)
-[Sprite](components.Sprite)
-[DSprite](components.DSprite)
-[MovieClip](components.MovieClip)
-[Scene](components.Scene)
-[Button](components.Button)
-[OrientationTrigger](components.OrientationTrigger)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
-[DSprite](components.DSprite)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/container.png) Container](components.Container)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/sprite.png) Sprite](components.Sprite)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/dsprite.png) DSprite](components.DSprite)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/movie.png) MovieClip](components.MovieClip)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/text.png) Text](components.Text)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/button.png) Button](components.Button)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/label.png) Label](components.Label)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/shape.png) Shape](components.Shape)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/fill.png) Fill](components.Fill)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spawner.png) Spawner](components.Spawner)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spawner-ring.png) SpawnerRing](components.SpawnerRing)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/music.png) BgMusic](components.BgMusic)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/slice9.png) NineSlicePlane](components.NineSlicePlane)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/select.png) SelectionHighlighter](components.SelectionHighlighter)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scroll.png) ScrollLayer](components.ScrollLayer)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/click-outside.png) ClickOutsideTrigger](components.ClickOutsideTrigger)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/ref.png) PrefabReference](components.PrefabReference)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scissor.png) Scissors](components.Scissors)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/mask.png) Mask](components.Mask)
+  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/text-input.png) TextInput](components.TextInput)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/orientation-trigger.png) OrientationTrigger](components.OrientationTrigger)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/resizer.png) Resizer](components.Resizer)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/trigger.png) Trigger](components.Trigger)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/number-input.png) NumberInput](components.NumberInput)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/progress.png) ProgressBar](components.ProgressBar)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/tileGrid.png) Tilemap](components.Tilemap)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/fly-text.png) FlyText](components.FlyText)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scene.png) Scene](components.Scene)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scroll.png) MobileJoystick](components.MobileJoystick)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/html.png) HTMLOverlay](components.HTMLOverlay)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spine.png) Spine](components.Spine)
+
+ Компоненты доступные из javascript
+--------------------------------------------
+
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/timer.png) Delay](components.Delay)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/game.png) SceneLinkedRequest](components.SceneLinkedRequest)
