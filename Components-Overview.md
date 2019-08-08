@@ -15,7 +15,7 @@ Thing-Editor имеет большой спосок встроенных ком�
 
 [Подробнее о создании custom компонентов]()
 
-Список стандартных компонентов Thing-Editor:[#components-list]
+Список стандартных компонентов Thing-Editor:(#components-list)
 --------------------------------------------
 
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/container.png) Container](components.Container)
