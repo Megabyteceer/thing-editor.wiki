@@ -14,8 +14,8 @@ Thing-Editor имеет большой спосок встроенных ком�
 При необходимости, в зависимости  от жанра разрабатываемой игры, разработчик может добавить свои собственные (custom) компоненты, унаследованные от встроенных компонентов.
 
 [Подробнее о создании custom компонентов]()
-
-Список стандартных компонентов Thing-Editor:(#components-list)
+<a id="components-list" class="anchor" href="#components-list" aria-hidden="true"></a>
+Список стандартных компонентов Thing-Editor:
 --------------------------------------------
 
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/container.png) Container](components.Container)
