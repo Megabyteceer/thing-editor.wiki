@@ -13,7 +13,7 @@
 ```javascript
 import FlyText from "thing-engine/js/components/fly-text";
 
-FlyText.flyText('Locked', 300, 300);
+FlyText.flyText('My Fying Text', 300, 300);
 ```
 
 ------------------------
