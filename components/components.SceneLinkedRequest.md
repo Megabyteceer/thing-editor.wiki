@@ -15,12 +15,28 @@
 Создает привязанный к сцене HTTP запрос.
 
 Параметром **owner** можно задать экранный объект, к которому будет привязан созданный запрос в качестве дочернего объекта. Если оставить этот параметр пустым, то созданный запрос будет привязан к [game.currentContainer]().
-
+_____________________________________________
+#### text()
+**Возвращаемый тип:** SceneLinkedRequest
+Устанавливает формат данных, возвращаемых запросом, в текстовый *String*.
+_____________________________________________
+#### json()
+**Возвращаемый тип:** SceneLinkedRequest
+Устанавливает формат данных, возвращаемых запросом, в JSON. Данный формат включен по умолчанию.
+_____________________________________________
+#### blob()
+**Возвращаемый тип:** SceneLinkedRequest
+Устанавливает формат данных, возвращаемых запросом, в *Blob*.
+_____________________________________________
+#### arrayBuffer()
+**Возвращаемый тип:** SceneLinkedRequest
+Устанавливает формат данных, возвращаемых запросом, в *ArrayBuffer*.
 _____________________________________________
 #### fetch(url : String, options : [Object], fetchOverride : Function = null)
 **Возвращаемый тип:** Promise
 
-Отправка HTTP запроса. Параметры **url** и **options**, как и возвращаемое значение, полностью совпадают с параметрами стандартного *javascript* метода [fetch](), потому как именно он используется компонентом *SceneLinkedRequest* внутри. Параметр *fetchOverride* позволяет подменить стандартный *fetch* и использовать для запроса свою функцию.
+Отправка HTTP запроса. Параметры **url** и **options**, полностью совпадают с параметрами стандартного *javascript* метода [fetch](), потому как именно он используется компонентом *SceneLinkedRequest* внутри. Параметр *fetchOverride* позволяет подменить стандартный *fetch* и использовать для запроса свою функцию.
+Возвращаемый Promise в качесве результата передает данные, в формате *json*, *text*, *blob* или *arrayBuffer*, в зависимости от того в какой режим данных запрос был переключен перед вызовом *fetch* метода. См. методы установки формата возвращаемых данных: [text](), [json](), [blob](), [arrayBuffer]().
 
 ```javascript
 	import SceneLinkedRequest from "/thing-engine/js/components/scene-linked-request.js";
@@ -28,8 +44,8 @@ _____________________________________________
 
 	let r = SceneLinkedRequest.create(owner); //returns display object sceneLinkedRequest, linked to owner or game.currentContainer
 
-	r.fetch('https://google.com') //methos fetch has same interface as https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
-	.then(resp => resp.text()) //convert response in to text string;
+	r.text() //convert result in text string
+	.fetch('https://google.com') //methos fetch has same interface as https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 	.then((txt) => {
 		console.log(txt);  //use response as you want.
 	});

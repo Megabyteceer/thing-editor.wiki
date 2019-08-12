@@ -11,7 +11,7 @@
 #### hoverImage
 Тип: [String](Fields-Overview#String)
 
-По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite][components.Sprite]. *hoverImage* позволяет определить как будет выглядеть кнопка при наведении курсора. В случае, если значение свойства *hoverImage* установленовлено в 'none' (в javascript оно примет значение *null*), Button реализует *hover* эффект поворотом кнопки на небольшой угол. Чтобы отключить этот эффект поворота - установите значение *hoverImage* равным значению *image*.
+По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite](components.Sprite). *hoverImage* позволяет определить как будет выглядеть кнопка при наведении курсора. В случае, если значение свойства *hoverImage* установленовлено в 'none' (в javascript оно примет значение *null*), Button реализует *hover* эффект поворотом кнопки на небольшой угол. Чтобы отключить этот эффект поворота - установите значение *hoverImage* равным значению *image*.
 
 Дополнительно при наведении курсора на кнопку, для нее вызывается метод [gotoLabelRecursive](components.MovieClip#gotolabelrecursive-labelname--string) с меткой **'btn-over'**. При уходе курсора с кнопки это метод вызывается с меткой **'btn-out'**. Это позволяет анимировать *over* эффект кнопки с использованием дочерних анимированных [MovieClip компонентов](components.MovieClip).
 
@@ -19,13 +19,13 @@ _____________________________________________
 #### pressImage
 Тип: [String](Fields-Overview#String)
 
-По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite][components.Sprite]. *pressImage* позволяет определить как будет выглядеть кнопка при нажатии на нее. В случае, если значение свойства *pressImage* установленовлено в 'none' (в javascript оно примет значение *null*), Button реализует *press* эффект уменишением размера кнопки в 0.9 раза. Чтобы отключить этот эффект - установите значение *pressImage* равным значению *image*.
+По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite](components.Sprite). *pressImage* позволяет определить как будет выглядеть кнопка при нажатии на нее. В случае, если значение свойства *pressImage* установленовлено в 'none' (в javascript оно примет значение *null*), Button реализует *press* эффект уменишением размера кнопки в 0.9 раза. Чтобы отключить этот эффект - установите значение *pressImage* равным значению *image*.
 
 _____________________________________________
 #### disabledImage
 Тип: [String](Fields-Overview#String)
 
-По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite][components.Sprite]. *disabledImage* позволяет определить как будет выглядеть кнопка в disabled состоянии (состояние когда ее свойство [intaratcive](components.Container#intaratcive), унаследованное от [Container](components.Container) установленно в *false*). В случае, если значение свойства *disabledImage* установленовлено в 'none' (в javascript оно примет значение *null*), Button реализует *disabled* эффект прозрачностью кнопки. Чтобы отключить этот эффект прозрачности - установите значение *disabledImage* равным значению *image*, либо [disabledAplha](#disabledAplha) равное 1;
+По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite](components.Sprite). *disabledImage* позволяет определить как будет выглядеть кнопка в disabled состоянии (состояние когда ее свойство [intaratcive](components.Container#intaratcive), унаследованное от [Container](components.Container) установленно в *false*). В случае, если значение свойства *disabledImage* установленовлено в 'none' (в javascript оно примет значение *null*), Button реализует *disabled* эффект прозрачностью кнопки. Чтобы отключить этот эффект прозрачности - установите значение *disabledImage* равным значению *image*, либо [disabledAplha](#disabledAplha) равное 1;
 
 _____________________________________________
 #### disabledAplha
