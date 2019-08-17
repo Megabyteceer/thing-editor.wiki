@@ -61,8 +61,10 @@ _____________________________________________
 ----------------------------
 [Свойства, унаследованные от Container](components.Container#name)
 
+[Окно текстур](Components-Overview)
+
 [Компоненты](Components-Overview)
 
 [Редактируемые поля](Fields-Overview)
 
-[PIXI.js Sprite](https://pixijs.download/dev/docs/PIXI.Sprite.html)
+[PIXI.Sprite](https://pixijs.download/dev/docs/PIXI.Sprite.html)

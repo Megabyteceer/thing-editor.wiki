@@ -26,6 +26,8 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
+[Свойства, унаследованные от Container](components.Container#name)
+
 [Mask](components.Mask)
 
 [Компоненты](Components-Overview)

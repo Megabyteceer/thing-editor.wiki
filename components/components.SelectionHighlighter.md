@@ -1,7 +1,7 @@
 [компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/select.png) SelectionHighlighter
 ===================================================================
 
-Наследуется от [MovieClip](components.MovieClip), и включает в себя все его свойства.
+Наследуется от [DSprite](components.DSprite), и включает в себя все его свойства.
 
 **SelectionHighlighter** - компонент, предназначенный для обазначения выбора некоторого объекта на экране.
 
@@ -31,11 +31,8 @@
 
 Связанные темы:
 ----------------------------
-[Изменение формы кликабельной области при помощи компонента Shape](components.Shape#shape-as-hit-area)
 
-[Callback редактор]()
-
-[Свойства, унаследованные от Container](components.Container#name)
+[Свойства, унаследованные от DSprite]()
 
 [Редактируемые поля](Fields-Overview)
 

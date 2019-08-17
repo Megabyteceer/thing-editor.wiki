@@ -14,6 +14,8 @@
 
 Связанные темы:
 ----------------------------
+[Свойства, унаследованные от Container](components.Container#name)
+
 [Scissors](components.Scissors)
 
 [Компоненты](Components-Overview)

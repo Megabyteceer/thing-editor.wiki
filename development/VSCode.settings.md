@@ -1,6 +1,6 @@
 Настройка VSCode для работы с Thing-Editor
 ----------------------------
-[VScode]() - редактор кода от компании Microsoft, рекомендуемый при разработке игр в Thing-Editor. Thing-Editor имеет частичную интеграцию с данным редактором, делающую разработку комфортнее. Скачать и установить *VSCode* можно с [официального сайта VSCode](https://code.visualstudio.com/download).
+[VScode](https://code.visualstudio.com) - редактор кода от компании Microsoft, рекомендуемый при разработке игр в Thing-Editor. Thing-Editor имеет частичную интеграцию с данным редактором, делающую разработку комфортнее. Скачать и установить *VSCode* можно с [официального сайта VSCode](https://code.visualstudio.com/download).
 
 Thing-Editor автоматически открывает исходные файлы Компонентов при двойном клике по компонену, либо при обнаружении ошибок в его исходном коде. Рекомендуется настроить *VSCode* в качестве приложения по умолчаню для '.js' файлов.
 
@@ -26,8 +26,8 @@ node index.js n
 
 Связанные темы:
 ----------------------------
-[Компоненты](Components-Overview)
+[Общая информация для Javascript разработчика]()
 
-[Редактируемые поля](Fields-Overview)
+[Разработка Custom компонентов (игровых объектов)]()
 
-[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)
+[VScode](https://code.visualstudio.com/download)

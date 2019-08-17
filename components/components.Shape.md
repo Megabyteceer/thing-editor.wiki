@@ -81,4 +81,4 @@ _____________________________________________
 
 [Редактируемые поля](Fields-Overview)
 
-[PIXI.js Sprite](https://pixijs.download/dev/docs/PIXI.Sprite.html)
+[PIXI.Graphics](https://pixijs.download/dev/docs/PIXI.Graphics.html)

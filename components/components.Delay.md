@@ -52,10 +52,6 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[редактор тайловых карт]()
+[HTTP запросы SceneLinkedRequest]()
 
-[Tilemap.tileMapProcessor]()
-
-[Компоненты](Components-Overview)
-
-[Редактируемые поля](Fields-Overview)
+[Общая информация для Javascript разработчика](Development-Basics)

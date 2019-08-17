@@ -250,4 +250,6 @@ _____________________________________________
 
 [Редактируемые поля](Fields-Overview)
 
-[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)
+[PIXI.js]()
+
+[ifdef-loader](https://github.com/nippur72/ifdef-loader)

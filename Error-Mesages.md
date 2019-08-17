@@ -541,8 +541,6 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[Компоненты](Components-Overview)
+[Интерфейс игрового редактора]()
 
-[Редактируемые поля](Fields-Overview)
-
-[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)
+[Общая информация о Thing-Editor](Home)

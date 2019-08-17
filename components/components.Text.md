@@ -117,3 +117,5 @@ _____________________________________________
 [Компоненты](Components-Overview)
 
 [Редактируемые поля](Fields-Overview)
+
+[PIXI.Text](https://pixijs.download/dev/docs/PIXI.Text.html)

@@ -61,10 +61,11 @@ ______________________________________________
 
 Связанные темы:
 ----------------------------
-[редактор тестовых ресурсов]()
 
-[Свойства, унаследованные от Text](components.Text#text)
+[Свойства, унаследованные от Container](components.Container#name)
 
 [Компоненты](Components-Overview)
 
 [Редактируемые поля](Fields-Overview)
+
+[Spine animation](https://esotericsoftware.com)

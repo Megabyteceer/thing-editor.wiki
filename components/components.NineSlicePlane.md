@@ -48,3 +48,5 @@ _____________________________________________
 [Компоненты](Components-Overview)
 
 [Редактируемые поля](Fields-Overview)
+
+[PIXI.NineSlicePlane]()
