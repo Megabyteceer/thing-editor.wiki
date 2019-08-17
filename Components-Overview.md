@@ -56,3 +56,7 @@ Thing-Editor имеет большой спосок встроенных ком�
 
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/timer.png) Delay](components.Delay)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/game.png) SceneLinkedRequest](components.SceneLinkedRequest)
+
+
+[<- Предыдущая страница](editor.Notifications)
+[Следующая страница ->](Error-Mesages)

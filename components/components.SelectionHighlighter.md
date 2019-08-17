@@ -26,7 +26,8 @@
 Если в качестве параметра будет передана строка, она будет использована как 'data-path' путь к целевому объекту.
 При выделение объекта для *SelectionHighlighter* объекта вызывается метод [gotoLabelRecursive](components.MovieClip#gotolabelrecursive-labelname--string) с меткой **'select'**.
 
-[Следующая страница ->]()
+[<- Предыдущая страница](components.NineSlicePlane)
+[Следующая страница ->](components.Shape)
 
 Связанные темы:
 ----------------------------
