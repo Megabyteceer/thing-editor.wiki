@@ -27,7 +27,7 @@
 При выделение объекта для *SelectionHighlighter* объекта вызывается метод [gotoLabelRecursive](components.MovieClip#gotolabelrecursive-labelname--string) с меткой **'select'**.
 
 [<- Предыдущая страница](components.NineSlicePlane)
-[Следующая страница ->](components.Shape)
+[Следующая страница ->](components.ScrollLayer)
 
 Связанные темы:
 ----------------------------

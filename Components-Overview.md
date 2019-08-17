@@ -36,12 +36,12 @@ Thing-Editor имеет большой спосок встроенных ком�
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scroll.png) ScrollLayer](components.ScrollLayer)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/click-outside.png) ClickOutsideTrigger](components.ClickOutsideTrigger)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/ref.png) PrefabReference](components.PrefabReference)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/trigger.png) Trigger](components.Trigger)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scissor.png) Scissors](components.Scissors)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/mask.png) Mask](components.Mask)
-  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/text-input.png) TextInput](components.TextInput)
+ * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/text-input.png) TextInput](components.TextInput)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/orientation-trigger.png) OrientationTrigger](components.OrientationTrigger)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/resizer.png) Resizer](components.Resizer)
- * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/trigger.png) Trigger](components.Trigger)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/number-input.png) NumberInput](components.NumberInput)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/progress.png) ProgressBar](components.ProgressBar)
  * [![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/tileGrid.png) Tilemap](components.Tilemap)
@@ -59,4 +59,10 @@ Thing-Editor имеет большой спосок встроенных ком�
 
 
 [<- Предыдущая страница](editor.Notifications)
-[Следующая страница ->](Error-Mesages)
+[Следующая страница ->](components.Container)
+
+Связанные темы:
+----------------------------
+[Компоненты](Components-Overview),
+[Редактируемые поля](Fields-Overview),
+[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)

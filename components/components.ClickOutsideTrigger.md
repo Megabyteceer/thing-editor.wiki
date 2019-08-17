@@ -15,7 +15,7 @@
 Чаще всего указывает на метод [hide](components.Trigger#hide) объекта [Trigger](components.Trigger)
 
 [<- Предыдущая страница](components.ScrollLayer)
-[Следующая страница ->](components.Container)
+[Следующая страница ->](components.PrefabReference)
 
 Связанные темы:
 ----------------------------

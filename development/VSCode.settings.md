@@ -23,3 +23,9 @@ node index.js n
 
 [<- Предыдущая страница](Fields-Overview)
 [Следующая страница ->](tileMapProcessor)
+
+Связанные темы:
+----------------------------
+[Компоненты](Components-Overview),
+[Редактируемые поля](Fields-Overview),
+[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)

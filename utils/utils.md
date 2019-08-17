@@ -64,3 +64,12 @@ import { stepToR } from "thing-engine/js/utils/utils.js";
 this.rotation = stepToR(this.rotation, 0, 1.0);
 ```
 
+
+[<- Предыдущая страница](utils.Sound)
+[Следующая страница ->](Error-Mesages)
+
+Связанные темы:
+----------------------------
+[Свойства, унаследованные от Sprite](components.Sprite#image)
+[Компоненты](Components-Overview),
+[Редактируемые поля](Fields-Overview)

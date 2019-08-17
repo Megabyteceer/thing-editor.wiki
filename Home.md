@@ -21,3 +21,9 @@ ___
 
 [Следующая страница ->](editor.Overview)
 
+
+Связанные темы:
+----------------------------
+[Компоненты](Components-Overview),
+[Редактируемые поля](Fields-Overview),
+[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)

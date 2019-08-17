@@ -86,7 +86,7 @@ ______________________________________________
 
 
 [<- Предыдущая страница](components.SelectionHighlighter)
-[Следующая страница ->](components.SelectionHighlighter)
+[Следующая страница ->](components.ClickOutsideTrigger)
 
 Связанные темы:
 ----------------------------

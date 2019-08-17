@@ -47,12 +47,12 @@ components\components.SelectionHighlighter.md
 components\components.ScrollLayer.md
 components\components.ClickOutsideTrigger.md
 components\components.PrefabReference.md
+components\components.Trigger.md
 components\components.Scissors.md
 components\components.Mask.md
 components\components.TextInput.md
 components\components.OrientationTrigger.md
 components\components.Resizer.md
-components\components.Trigger.md
 components\components.NumberInput.md
 components\components.ProgressBar.md
 components\components.Tilemap.md

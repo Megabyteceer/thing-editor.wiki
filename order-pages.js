@@ -24,8 +24,12 @@ for(let f of files) {
 	}
 	dublicates[f] = true;
 
-	content2 = repcateLink(f, replacerNextPage, content, 'Следующая страница ->', nextFileName);
-	content2 = repcateLink(f, replacerPrevPage, content, '<- Предыдущая страница', prevFileName);
+	if(content2.indexOf('Связанные темы') < 0) {
+		console.warn('no related link for: ' + f);
+	}
+
+	content2 = repcateLink(f, replacerNextPage, content2, 'Следующая страница ->', nextFileName);
+	content2 = repcateLink(f, replacerPrevPage, content2, '<- Предыдущая страница', prevFileName);
 
 	if(content2 !== content) {
 		fs.writeFileSync(f, content2, 'utf8');
@@ -37,12 +41,12 @@ for(let f of files) {
 function repcateLink(f, replacer, content, linkText, filename) {
 	if(filename) {
 		filename = path.basename(filename, '.md');
-		if(!content.match(replacerNextPage)) {
+		if(!content.match(replacer)) {
 			console.warn('no next page for ' + f);
-		} else if(content.match(replacerNextPage).length > 1) {
+		} else if(content.match(replacer).length > 1) {
 			console.warn('next page defined twice in ' + f);
 		} else {
-			content = content.replace(replacerNextPage, '[Следующая страница ->](' + filename + ')');
+			content = content.replace(replacer, '[' + linkText + '](' + filename + ')');
 		}
 	}
 	return content;
