@@ -61,6 +61,8 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[Свойства, унаследованные от Container](components.Container#name),
-[Компоненты](Components-Overview),
+[Свойства, унаследованные от Container](components.Container#name)
+
+[Компоненты](Components-Overview)
+
 [настройки проекта]()

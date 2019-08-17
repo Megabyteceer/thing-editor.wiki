@@ -24,6 +24,10 @@ ___
 
 Связанные темы:
 ----------------------------
-[Компоненты](Components-Overview),
-[Редактируемые поля](Fields-Overview),
-[PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)
+[Интерфейс игрового редактора]()
+
+[Общая информация для Javascript разработчика]()
+
+[Разработка Custom компонентов (игровых объектов)]()
+
+[PIXI.js](https://pixijs.download/dev/docs/)

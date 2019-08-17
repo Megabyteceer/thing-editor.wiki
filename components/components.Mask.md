@@ -14,5 +14,6 @@
 
 Связанные темы:
 ----------------------------
-[Scissors](components.Scissors),
+[Scissors](components.Scissors)
+
 [Компоненты](Components-Overview)

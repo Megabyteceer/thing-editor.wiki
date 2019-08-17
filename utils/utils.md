@@ -71,5 +71,7 @@ this.rotation = stepToR(this.rotation, 0, 1.0);
 Связанные темы:
 ----------------------------
 [Свойства, унаследованные от Sprite](components.Sprite#image)
-[Компоненты](Components-Overview),
+
+[Компоненты](Components-Overview)
+
 [Редактируемые поля](Fields-Overview)

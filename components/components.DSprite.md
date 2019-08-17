@@ -40,6 +40,8 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[Свойства, унаследованные от Sprite](components.Sprite#image),
-[Компоненты](Components-Overview),
+[Свойства, унаследованные от Sprite](components.Sprite#image)
+
+[Компоненты](Components-Overview)
+
 [Редактируемые поля](Fields-Overview)

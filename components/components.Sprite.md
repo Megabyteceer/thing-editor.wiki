@@ -60,6 +60,9 @@ _____________________________________________
 Связанные темы:
 ----------------------------
 [Свойства, унаследованные от Container](components.Container#name)
-[Компоненты](Components-Overview),
-[Редактируемые поля](Fields-Overview),
+
+[Компоненты](Components-Overview)
+
+[Редактируемые поля](Fields-Overview)
+
 [PIXI.js Sprite](https://pixijs.download/dev/docs/PIXI.Sprite.html)

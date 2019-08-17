@@ -38,7 +38,10 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[Свойства, унаследованные от Container](components.Container#name),
-[Компоненты](Components-Overview),
-[Callback редактор](),
+[Свойства, унаследованные от Container](components.Container#name)
+
+[Компоненты](Components-Overview)
+
+[Callback редактор]()
+
 [настройки проекта]()

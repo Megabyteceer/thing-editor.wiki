@@ -79,7 +79,10 @@ ______________________________________________
 
 Связанные темы:
 ----------------------------
-[Редактор анимаций (Timeline)](),
-[Свойства, унаследованные от DSprite](components.DSprite#image),
-[Компоненты](Components-Overview),
+[Редактор анимаций (Timeline)]()
+
+[Свойства, унаследованные от DSprite](components.DSprite#image)
+
+[Компоненты](Components-Overview)
+
 [Редактируемые поля](Fields-Overview)

@@ -132,8 +132,11 @@ ______________________________________________
 
 Связанные темы:
 ----------------------------
-[Изменение формы кликабельной области при помощи компонента Shape](components.Shape#shape-as-hit-area),
-[Callback редактор](),
-[Свойства, унаследованные от Container](components.Container#name),
+[Изменение формы кликабельной области при помощи компонента Shape](components.Shape#shape-as-hit-area)
+
+[Callback редактор]()
+
+[Свойства, унаследованные от Container](components.Container#name)
+
 [Редактируемые поля](Fields-Overview)
 

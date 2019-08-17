@@ -166,6 +166,8 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[Компоненты](Components-Overview),
-[Редактируемые поля](Fields-Overview),
+[Компоненты](Components-Overview)
+
+[Редактируемые поля](Fields-Overview)
+
 [PIXI.js Container](https://pixijs.download/dev/docs/PIXI.Container.html)

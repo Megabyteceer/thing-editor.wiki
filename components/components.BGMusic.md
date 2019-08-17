@@ -80,7 +80,10 @@ ______________________________________________
 
 Связанные темы:
 ----------------------------
-[Библиотека звуков](editor.Sounds),
-[Свойства, унаследованные от Container](components.Container#name),
-[Компоненты](Components-Overview),
+[Библиотека звуков](editor.Sounds)
+
+[Свойства, унаследованные от Container](components.Container#name)
+
+[Компоненты](Components-Overview)
+
 [Настройки звука](ProjectSettings#sound-settings)
