@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/button.png) Button
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/button.png) Button
 ===================================================================
 
 Наследуется от [DSprite](components.DSprite), и включает в себя все его свойства.
@@ -138,7 +138,7 @@ ______________________________________________
 
 [Callback редактор]()
 
-[Свойства, унаследованные от DSprite]()
+[Свойства, унаследованные от DSprite](components.DSprite#image)
 
 [Редактируемые поля](Fields-Overview)
 
