@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spine.png) Spine
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spine.png) Spine
 ===================================================================
 
 Наследуется от [Container](components.Container), и включает в себя все его свойства.

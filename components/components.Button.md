@@ -138,7 +138,7 @@ ______________________________________________
 
 [Callback редактор]()
 
-[Свойства, унаследованные от DSprite](components.DSprite#image)
+[Свойства, унаследованные от DSprite](components.DSprite#xSpeed)
 
 [Редактируемые поля](Fields-Overview)
 

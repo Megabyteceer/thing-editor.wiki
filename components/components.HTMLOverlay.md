@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/html.png) HTMLOverlay
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/html.png) HTMLOverlay
 ===================================================================
 
 Наследуется от [ScrollLayer](components.ScrollLayer), и включает в себя все его свойства.

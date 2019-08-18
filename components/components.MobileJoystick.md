@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scroll.png) MobileJoystick
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/scroll.png) MobileJoystick
 ===================================================================
 
 Наследуется от [DSprite](components.DSprite), и включает в себя все его свойства.

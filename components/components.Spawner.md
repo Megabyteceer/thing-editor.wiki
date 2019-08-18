@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spawner.png) Spawner
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spawner.png) Spawner
 ===================================================================
 
 Наследуется от [Container](components.Container), и включает в себя все его свойства.
@@ -73,7 +73,7 @@ ______________________________________________
 
 Связанные темы:
 ----------------------------
-[Библиотека префабов]()
+[Библиотека префабов](editor.Prefabs)
 
 [Свойства, унаследованные от Container](components.Container#name)
 

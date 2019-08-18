@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/number-input.png) NumberInput
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/number-input.png) NumberInput
 ===================================================================
 
 Наследуется от [Container](components.Container), и включает в себя все его свойства.
@@ -134,9 +134,9 @@ ______________________________________________
 ----------------------------
 [Data-path редактор]()
 
-[Библиотека префабов]()
+[Библиотека префабов](editor.Prefabs)
 
-[Свойства, унаследованные от Container]()
+[Свойства, унаследованные от Container](components.Container#name)
 
 [Компоненты](Components-Overview)
 

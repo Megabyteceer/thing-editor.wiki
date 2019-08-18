@@ -1,9 +1,9 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spawner-ring.png) SpawnerRing
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/spawner-ring.png) SpawnerRing
 ===================================================================
 
 Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
-**SpawnerRing** - компонент, чье действие похоже на [Spawner](#components.Spawner). SpawnerRing генерирует кольцо из экземпляров [префаба]() и добавляет их в заданный контейнер. Самое распространенное применение - взрыв из частиц. Однако *SpawnerRing* может использоваться для генерации пуль или спавна врагов.
+**SpawnerRing** - компонент, чье действие похоже на [Spawner](components.Spawner). SpawnerRing генерирует кольцо из экземпляров [префаба]() и добавляет их в заданный контейнер. Самое распространенное применение - взрыв из частиц. Однако *SpawnerRing* может использоваться для генерации пуль или спавна врагов.
 
 Редактируемые свойства:
 ------------------------
@@ -54,7 +54,7 @@ _____________________________________________
 
 Связанные темы:
 ----------------------------
-[Библиотека префабов]()
+[Библиотека префабов](editor.Prefabs)
 
 [Свойства, унаследованные от Container](components.Container#name)
 

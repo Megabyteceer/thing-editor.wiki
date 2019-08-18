@@ -70,4 +70,4 @@ this.rotation = stepToR(this.rotation, 0, 1.0);
 
 Связанные темы:
 ----------------------------
-[Общая информация для Javascript разработчика]()
+[Общая информация для Javascript разработчика](Development-Basics)

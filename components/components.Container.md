@@ -1,4 +1,4 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/container.png) Container
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/container.png) Container
 ===================================================================
 
 **Container** - самый простой компонент в Thing-Editor. Container - это класс, напрямую взятый из [pixi.js](https://pixijs.download/dev/docs/PIXI.Container.html)
@@ -41,7 +41,7 @@ _____________________________________________
 #### interactive
 Тип: [Boolean](Fields-Overview#Boolean)
 
-Кликабельность объекта. Подробнее в [справке PIXI](https://pixijs.download/dev/docs/PIXI.Container.html#interactive). По умолчанию, это поле отключено #### false####  у всех компонентов, кроме [Button](), поэтому, любой спрайт добавленный на сцену будет кликаться игроком на сквозь, и клик будет срабатывать на кнопке, которая скрыта под спрайтом. Для того чтобы сделать спрайт не пропускающим клик, установите свойство *interactive* в *true*. Обычный спрайт имеет кликабельную форму в виде прямоугольника. Для изменения кликабельной формы (HitArea) кнопки или спрайта используйте компонент [Shape, как область клика](components.Shape#shape-as-hit-area)
+Кликабельность объекта. Подробнее в [справке PIXI](https://pixijs.download/dev/docs/PIXI.Container.html#interactive). По умолчанию, это поле отключено #### false####  у всех компонентов, кроме [Button](components.Button), поэтому, любой спрайт добавленный на сцену будет кликаться игроком на сквозь, и клик будет срабатывать на кнопке, которая скрыта под спрайтом. Для того чтобы сделать спрайт не пропускающим клик, установите свойство *interactive* в *true*. Обычный спрайт имеет кликабельную форму в виде прямоугольника. Для изменения кликабельной формы (HitArea) кнопки или спрайта используйте компонент [Shape, как область клика](components.Shape#shape-as-hit-area)
 _____________________________________________
 #### __lockSelection
 Тип: [Boolean](Fields-Overview#Boolean)
@@ -156,7 +156,7 @@ _____________________________________________
 _____________________________________________
 #### gotoLabelRecursive (*labelName* : [String](Fields-Overview#String))
 
-Метод, тесно связанный с MovieClip компонентом, поэтому его описание находится в разделе [MovieClip](components.MovieClip#gotolabelrecursive-labelname--string)
+Метод, тесно связанный с MovieClip компонентом, поэтому его описание находится в разделе [MovieClip](components.MovieClip)
 _____________________________________________
 
 > Дополнительно, компонент *Container* имеет несколько методов, вызов которых разработчиком не требуется, однако они доступны для переопределения в *javascript*. Эти методы описаны в разделе [Разработка Custom компонентов]().

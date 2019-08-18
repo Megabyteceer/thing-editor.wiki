@@ -1,9 +1,9 @@
-[компоненты](/Megabyteceer/thing-editor/wiki/component) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/ref.png) PrefabReference
+[компоненты](Components-Overview) : ![Иконка компонента](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/tree/ref.png) PrefabReference
 ===================================================================
 
 Наследуется от [Container](components.Container), и включает в себя все его свойства.
 
-**PrefabReference** - компонент, позволяющий вставить на сцену ссылку на префаб из библиотеки префабов. Подробнее: [Библиотека префабов](). При загрузке сцены в игре, объект *PrefabReference* будет заменен на соответствующий префаб.
+**PrefabReference** - компонент, позволяющий вставить на сцену ссылку на префаб из библиотеки префабов. Подробнее: [Библиотека префабов](editor.Prefabs). При загрузке сцены в игре, объект *PrefabReference* будет заменен на соответствующий префаб.
 
 Редактируемые свойства:
 ------------------------
@@ -46,7 +46,7 @@ _____________________________________________
 ----------------------------
 [Префаб]()
 
-[Библиотека префабов]()
+[Библиотека префабов](editor.Prefabs)
 
 [Свойства, унаследованные от Container](components.Container#name)
 
