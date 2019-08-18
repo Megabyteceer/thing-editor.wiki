@@ -68,7 +68,7 @@ components\components.Delay.md
 ProjectSettings.md
 
 development\Development-Basics.md
-development\Custom-Comonents.md
+development\Custom-Components.md
 development\Fields-Overview.md
 development\VSCode.settings.md
 development\tileMapProcessor.md
@@ -84,4 +84,4 @@ utils\utils.L.md
 utils\utils.Sound.md
 utils\utils.md
 
-Error-Mesages.md
+Error-Messages.md

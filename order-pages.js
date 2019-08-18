@@ -8,7 +8,7 @@ let files = fs.readFileSync('pages-order.txt', 'utf8');
 files = files.split('\n').filter(f => f);
 let i = 0;
 
-let dublicates = {};
+let duplicates = {};
 
 let replacerNextPage = /\[Следующая страница ->\]\(.*\)/gm;
 let replacerPrevPage = /\[<- Предыдущая страница\]\(.*\)/gm;
@@ -19,17 +19,17 @@ for(let f of files) {
 	let nextFileName = files[i + 1];
 	let prevFileName = files[i - 1];
 
-	if(dublicates[f]) {
+	if(duplicates[f]) {
 		throw new Error('pages-order.txt has duplicate entry: ' + f);
 	}
-	dublicates[f] = true;
+	duplicates[f] = true;
 
 	if(content2.indexOf('Связанные темы') < 0) {
 		console.warn('no related link for: ' + f);
 	}
 
-	content2 = repcateLink(f, replacerNextPage, content2, 'Следующая страница ->', nextFileName);
-	content2 = repcateLink(f, replacerPrevPage, content2, '<- Предыдущая страница', prevFileName);
+	content2 = replaceLink(f, replacerNextPage, content2, 'Следующая страница ->', nextFileName);
+	content2 = replaceLink(f, replacerPrevPage, content2, '<- Предыдущая страница', prevFileName);
 
 	if(content2 !== content) {
 		fs.writeFileSync(f, content2, 'utf8');
@@ -38,7 +38,7 @@ for(let f of files) {
 }
 
 
-function repcateLink(f, replacer, content, linkText, filename) {
+function replaceLink(f, replacer, content, linkText, filename) {
 	if(filename) {
 		filename = path.basename(filename, '.md');
 		if(!content.match(replacer)) {

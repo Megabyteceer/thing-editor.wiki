@@ -25,7 +25,7 @@ _____________________________________________
 #### disabledImage
 Тип: [String](Fields-Overview#String)
 
-По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite](components.Sprite). *disabledImage* позволяет определить как будет выглядеть кнопка в disabled состоянии (состояние когда ее свойство [interactive](components.Container#intaratcive), унаследованное от [Container](components.Container) установленно в *false*). В случае, если значение свойства *disabledImage* установлено в 'none' (в javascript оно примет значение *null*), Button реализует *disabled* эффект прозрачностью кнопки. Чтобы отключить этот эффект прозрачности - установите значение *disabledImage* равным значению *image*, либо [disabledAlpha](#disabledAlpha) равное 1;
+По умолчанию кнопка имеет внешний вид, определяемый свойством [image](components.Sprite#image), унаследованным от [Sprite](components.Sprite). *disabledImage* позволяет определить как будет выглядеть кнопка в disabled состоянии (состояние когда ее свойство [interactive](components.Container#interactive), унаследованное от [Container](components.Container) установленно в *false*). В случае, если значение свойства *disabledImage* установлено в 'none' (в javascript оно примет значение *null*), Button реализует *disabled* эффект прозрачностью кнопки. Чтобы отключить этот эффект прозрачности - установите значение *disabledImage* равным значению *image*, либо [disabledAlpha](#disabledAlpha) равное 1;
 
 _____________________________________________
 #### disabledAlpha

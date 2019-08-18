@@ -89,7 +89,7 @@ _____________________________________________
 #### isCanBePressed
 Тип: ['Boolean'](Fields-Overview#Boolean)
 
-Свойство, доступное только для чтения, и только из javascript кода. Определяет, может ли объект быть нажатым игроком в данный момент. Это свойство проверяет [interactive](components.Container#interactive) поле данного объекта, и *interactiveChildren* поля всех родительских объектов. Если [interactiveChildren](https://pixijs.download/dev/docs/PIXI.Sprite.html#interactiveChildren) хотя бы одного родителя будет *false*, то свойство вернет *false*. К тому же это поле учитывает цикл жизни сцены. Cцена, находящаяся в состоянии закрытия, блокирует взаимодействие игрока с ее объектами.
+Свойство, доступное только для чтения, и только из javascript кода. Определяет, может ли объект быть нажатым игроком в данный момент. Это свойство проверяет [interactive](components.Container#interactive) поле данного объекта, и *interactiveChildren* поля всех родительских объектов. Если [interactiveChildren](https://pixijs.download/dev/docs/PIXI.Sprite.html#interactiveChildren) хотя бы одного родителя будет *false*, то свойство вернет *false*. К тому же это поле учитывает цикл жизни сцены. Сцена, находящаяся в состоянии закрытия, блокирует взаимодействие игрока с ее объектами.
 Свойство *isCanBePressed* широко используется в интерактивных компонентах, наследующихся от *Container*, таких как [Button](components.Button), [ScrollLayer](components.ScrollLayer), и других.
 
 ------------------------
@@ -156,7 +156,7 @@ _____________________________________________
 _____________________________________________
 #### gotoLabelRecursive (*labelName* : [String](Fields-Overview#String))
 
-Метод, тесно связанный с MovieCllip компонентом, поэтому его описание находится в разделе [MovieClip](components.MovieClip#gotolabelrecursive-labelname--string)
+Метод, тесно связанный с MovieClip компонентом, поэтому его описание находится в разделе [MovieClip](components.MovieClip#gotolabelrecursive-labelname--string)
 _____________________________________________
 
 > Дополнительно, компонент *Container* имеет несколько методов, вызов которых разработчиком не требуется, однако они доступны для переопределения в *javascript*. Эти методы описаны в разделе [Разработка Custom компонентов]().
