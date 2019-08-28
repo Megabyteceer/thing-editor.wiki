@@ -17,7 +17,8 @@ let linksFinder = /\[([^\]]*)\]\(([^\)]*)\)/gm;
 const links = {};
 
 
-
+const excludes = {
+	'подробнее': true
 
 for(let f of files) {
 	let content = fs.readFileSync(f, 'utf8');
