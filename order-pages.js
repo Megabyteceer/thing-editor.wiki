@@ -16,10 +16,6 @@ let replacerPrevPage = /\[<- Предыдущая страница\]\(.*\)/gm;
 let linksFinder = /\[([^\]]*)\]\(([^\)]*)\)/gm;
 const links = {};
 
-
-const excludes = {
-	'подробнее': true
-
 for(let f of files) {
 	let content = fs.readFileSync(f, 'utf8');
 
@@ -58,6 +54,8 @@ for(let f of files) {
 
 	content = replaceLink(f, replacerNextPage, content, 'Следующая страница ->', nextFileName);
 	content = replaceLink(f, replacerPrevPage, content, '<- Предыдущая страница', prevFileName);
+	
+	/*
 	linksFinder.lastIndex = 0;
 	content = content.toString().replace(linksFinder, (substr, m1, m2, offset) => {	
 		
@@ -83,7 +81,7 @@ for(let f of files) {
 		}
 
 		return '[' + text + '](' + link + ')';
-	});
+	});*/
 
 
 	if(content !== srcContent) {
