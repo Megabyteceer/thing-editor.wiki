@@ -63,6 +63,7 @@ components\components.HTMLOverlay.md
 components\components.Spine.md
 components\components.SceneLinkedRequest.md
 components\components.Delay.md
+components\components.BitmapText.md
 
 
 ProjectSettings.md
