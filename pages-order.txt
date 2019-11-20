@@ -35,6 +35,7 @@ components\components.Sprite.md
 components\components.DSprite.md
 components\components.MovieClip.md
 components\components.Text.md
+components\components.MultilineText.md
 components\components.Button.md
 components\components.Label.md
 components\components.Shape.md
@@ -62,6 +63,7 @@ components\components.MobileJoystick.md
 components\components.HTMLOverlay.md
 components\components.Spine.md
 components\components.SceneLinkedRequest.md
+components\components.SceneLinkedPromise.md
 components\components.Delay.md
 components\components.BitmapText.md
 
