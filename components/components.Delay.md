@@ -47,11 +47,13 @@ _____________________________________________
 Данный метод унаследован, и может быть использован для досрочной отмены задержки и удаления счетчика.
 
 
-[<- Предыдущая страница](components.SceneLinkedRequest)
+[<- Предыдущая страница](components.SceneLinkedPromise)
 [Следующая страница ->](components.BitmapText)
 
 Связанные темы:
 ----------------------------
+[SceneLinkedPromise]()
+
 [HTTP запросы SceneLinkedRequest]()
 
 [Общая информация для Javascript разработчика](Development-Basics)
