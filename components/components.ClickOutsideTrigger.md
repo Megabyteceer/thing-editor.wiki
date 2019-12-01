@@ -11,7 +11,7 @@
 #### onClickOutside
 Тип: [call](Fields-Overview#call)
 
-Текстовое поле определяющее путь к методу, который будет вызван при клике за пределами данного контейнера. Подробнее см. [Callback редактор]()
+Текстовое поле определяющее путь к методу, который будет вызван при клике за пределами данного контейнера. Подробнее см. [Callback редактор](editor.Properties#call)
 Чаще всего указывает на метод [hide](components.Trigger#hide) объекта [Trigger](components.Trigger)
 
 [<- Предыдущая страница](components.ScrollLayer)
@@ -21,6 +21,6 @@
 ----------------------------
 [Свойства, унаследованные от Container](components.Container#name)
 
-[Callback редактор]()
+[Callback редактор](editor.Properties#call)
 
 [Компоненты](Components-Overview)

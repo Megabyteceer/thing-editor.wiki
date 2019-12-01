@@ -38,7 +38,7 @@ ______________________________________________
 ----------------------------
 [Изменение формы кликабельной области при помощи компонента Shape](components.Shape#shape-as-hit-area)
 
-[Callback редактор]()
+[Callback редактор](editor.Properties#call)
 
 [Свойства, унаследованные от Container](components.Container#name)
 
