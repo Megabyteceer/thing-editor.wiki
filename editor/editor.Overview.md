@@ -28,23 +28,34 @@ Thing-Editor состоит из нескольких окон, и главно�
 #### Подробное описание окон и элементов интерфейса:
 
 [Главное Меню](editor.MainMenu)
+
 [Окно игрового экрана](editor.Viewport)
+
 [Окно дерева сцены](editor.SceneTree)
+
 [Редактор свойств](editor.Properties)
+
 [Окно Компонентов](editor.Classes)
+
 [Библиотека префабов](editor.Prefabs)
 
 [Окно Анимации](editor.Timeline)
+
 [Список сцен](editor.Scenes)
+
 [Библиотека звуков](editor.Sounds)
 
 [Окно Текстовых ресурсов](editor.Text)
+
 [Окно текстур](editor.Textures)
+
 [Редактор тайловых карт](editor.TileEditor)
+
 [Окно Уведомлений](editor.Notifications)
 
 
 [<- Предыдущая страница](Home)
+
 [Следующая страница ->](editor.MainMenu)
 
 Связанные темы:
