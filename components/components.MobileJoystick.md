@@ -11,7 +11,7 @@
 #### isKeysController
 Тип: [Boolean](Fields-Overview#Boolean)
 
-Если это свойство установлено в *true*, то данный *MobileJoystick* управляет глобальными переменными игрового ввода [game.keys.left, game.keys.right, game.keys.up, game.keys.down]().
+Если это свойство установлено в *true*, то данный *MobileJoystick* управляет глобальными переменными игрового ввода [game.keys.left, game.keys.right, game.keys.up, game.keys.down](Game#keys).
 
 ------------------------
 
