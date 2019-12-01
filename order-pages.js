@@ -59,15 +59,16 @@ for(let f of files) {
 	linksFinder.lastIndex = 0;
 	content = content.toString().replace(linksFinder, (substr, m1, m2, offset) => {	
 		
-		let text = m1;
+		let text = m1.toLowerCase();
 		let link = m2;
-		if((text !== '<- Предыдущая страница') && 
-		(text !== 'Следующая страница ->') &&
+		if((text !== '<- предыдущая страница') && 
+		(text !== 'следующая страница ->') &&
+		(text !== 'подробнее') &&
 		(text.indexOf('!') < 0) &&
 		(content[offset -1] !== '!')) {
 			
 
-			let existsLink = links[text.toLowerCase()];
+			let existsLink = links[text];
 
 			if(link) {
 				if(existsLink && (link !== existsLink)) {
