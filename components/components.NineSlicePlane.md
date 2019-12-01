@@ -49,4 +49,4 @@ _____________________________________________
 
 [Редактируемые поля](Fields-Overview)
 
-[PIXI.NineSlicePlane]()
+[PIXI.NineSlicePlane](https://pixijs.download/v5.0.2/docs/PIXI.NineSlicePlane.html)
