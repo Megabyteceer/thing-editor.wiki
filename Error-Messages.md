@@ -713,8 +713,11 @@ _____________________________________________
 #### scene object without ___id detected
 На сцене обнаружен объект, который был создан из *javascript* не документированным способом. Например прямым вызовом конструктора new Container().
 Используйте методы [Lib.loadPrefab]() и [Lib._loadClassInstanceById]() для создания экранных объектов, чтобы соответствовать требованиям игрового редактора и не вызывать конфликтов [пулинга]().
+_____________________________________________
+###### 40903
+#### Can not add NaN checking for property '...'. Please make this property configurable or add noNullCheck flag in it`s descriptor
 
-
+Всем редактируемым свойствам, имеющим тип Number, автоматически добавляется проверка на присвоение нечислового значения. Ошибка 40903 возникает при неудачной попытке добавить такую проверку. Чтобы исправить ошибку необходимо сделать редактируемое поле конфигурируемым ([подробнее см. Object.defineProperty(), configurable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty)), либо отключить проверку, добавив флаг [noNullCheck](Fields-Overview#nonullcheck--boolean), если сделать свойство конфигурируемым невозможно.
 
 Недокументированная ошибка
 ----------------------------

@@ -85,6 +85,11 @@ _____________________________________________
 
 Расстояние между символами. Поле является оберткой для [pixi TextStyle.letterSpacing](https://pixijs.download/dev/docs/PIXI.TextStyle.html).
 _____________________________________________
+#### textTransform
+Тип: [Number](Fields-Overview#Number)
+
+Позволяет применить верхний или нижний регистр к тексту (uppercase, lowercase), либо сделать первые буквы всех слов заглавными (capitalize).
+_____________________________________________
 #### style.lineHeight
 Тип: [Number](Fields-Overview#Number)
 
