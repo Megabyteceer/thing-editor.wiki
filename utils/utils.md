@@ -44,6 +44,19 @@ import getValueByPath from "thing-engine/js/utils/get-value-by-path.js";
 this.text = getValueByPath(this.myEditableDataPath, this);
 ```
 _____________________________________________
+#### setValueByPath(path : String, value: *, _this : Object)
+
+Находит javascript переменную по пути, указанному в **path**, и присваивает ей значение **value**. 
+Параметр **_this** является объектом, который будет взят в качестве корневого объекта, c которого начнется поиск функции, в случае, если *path* начинается с **'this.'**.
+
+Основное назначение данного метода - возможность установить значение переменной из ключевого кадра анимации или [onClick](components.Button#onClick) события кнопки. Подробнее см. [Callback редактор](editor.Properties#call)
+```javascript
+// пример использования
+import setValueByPath from "thing-engine/js/utils/get-value-by-path.js";
+
+this.text = setValueByPath(this.myEditableDataPath, this);
+```
+_____________________________________________
 #### stepTo(value : Number, targetValue : Number, step : Number)
 **Возвращаемый тип:** Number
 

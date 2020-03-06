@@ -94,7 +94,7 @@ ______________________________________________
 ______________________________________________
 ##### hackTextureBySlotName (slotName: String, texture: PIXI.Texture | string)
 
-Заменяет текстуру слота с именем **slotName** на текстуру **texture**, если **texture** - строка, считает что это путь к текстуре и использует [getValueByPath]().
+Заменяет текстуру слота с именем **slotName** на текстуру **texture**, если **texture** - строка, считает что это путь к текстуре и использует [getValueByPath](utils#getvaluebypathpath--string-_this--object).
 ______________________________________________
 ##### Spine.allocatePool (spineDataName : String, count : Number)
 Статический метод.
