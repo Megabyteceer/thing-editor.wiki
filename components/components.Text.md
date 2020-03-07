@@ -109,7 +109,7 @@ _____________________________________________
 ------------------------
 
 #### setAlign (*labelName* : [String](Fields-Overview#String))
-Данный метод позволяет установить способ выравнивания текстового поля. Данный метод введен для возможность управлять выравниванием поля в зависимости от ориентации игрового экрана, через [OrientationTrigger]() вызовом метода *setAlign* через поля [onPortrait](), [onLandscape]().
+Данный метод позволяет установить способ выравнивания текстового поля. Данный метод введен для возможность управлять выравниванием поля в зависимости от ориентации игрового экрана, через [OrientationTrigger](components.OrientationTrigger) вызовом метода *setAlign* через поля [onPortrait](components.OrientationTrigger#onportrait), [onLandscape](components.OrientationTrigger#onlandscape).
 
 ------------------------
 
