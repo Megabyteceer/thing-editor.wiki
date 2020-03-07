@@ -210,7 +210,7 @@ _____________________________________________
 <a id="labels" class="anchor" href="#labels" aria-hidden="true"></a>
 Метки перехода
 ----------------------------
-На одном Таймлайне можно совмещать несколько анимаций, которые могут воспроизводиться по очереди, командой из *javascript* (методы [gotoLabel](), [gotoLabelRecursive](components.MovieClip#gotolabelrecursive-labelname--string)), любо по команде от другого объекта на сцене, например от объекта [Button](components.Button) событие [onClick](#onClick) с параметром *all.myMovieClipName.gotoLabel`run*.
+На одном Таймлайне можно совмещать несколько анимаций, которые могут воспроизводиться по очереди, командой из *javascript* (методы [gotoLabel](components.MovieClip#gotolabel-labelname--string), [gotoLabelRecursive](components.MovieClip#gotolabelrecursive-labelname--string)), любо по команде от другого объекта на сцене, например от объекта [Button](components.Button) событие [onClick](#onClick) с параметром *all.myMovieClipName.gotoLabel`run*.
 
 Начало каждой анимации обозначается текстовой меткой.
 Новая метка создается правым кликом по верхней желтой линейке Таймлайна:

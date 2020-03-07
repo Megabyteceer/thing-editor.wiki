@@ -44,6 +44,20 @@
 
 Если *SceneLinkedPromise.promise* метод вызван из [onShow](Custom-Components#onshow) метода сцены, и в качестве **owner** указан объект [game.currentFader](Game#currentfader--displayobject), то созданный Promise будет привязан к фейдеру, и сцена не начнет отображаться до тех пор, пока Promise не будет разрешен.
 
+______________________________________________
+
+#### SceneLinkedPromise.all(array : Array<SceneLinkedPromise>)
+**Возвращаемый тип:** SceneLinkedPromise
+
+Метод работает аналогично стандартному методу javascript [Promise.all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
+______________________________________________
+#### SceneLinkedPromise.resolve(value : *)
+**Возвращаемый тип:** SceneLinkedPromise
+
+Метод работает аналогично стандартному методу javascript [Promise.resolve]()
+______________________________________________
+
+
 [<- Предыдущая страница](components.SceneLinkedRequest)
 [Следующая страница ->](components.Delay)
 
