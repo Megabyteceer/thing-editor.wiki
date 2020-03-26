@@ -15,8 +15,7 @@ Thing-Editor имеет большой список встроенных ком�
 
 [Подробнее о создании custom компонентов](Custom-Components)
 
-<a style="display:none" id="components-list"></a>
-
+<a id="components-list" class="anchor" href="#components-list" aria-hidden="true"></a>
 Список стандартных компонентов Thing-Editor:
 --------------------------------------------
 
