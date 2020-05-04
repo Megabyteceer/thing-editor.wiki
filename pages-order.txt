@@ -49,6 +49,7 @@ components\components.ScrollLayer.md
 components\components.ClickOutsideTrigger.md
 components\components.PrefabReference.md
 components\components.Trigger.md
+components\components.StaticTrigger.md
 components\components.Scissors.md
 components\components.Mask.md
 components\components.TextInput.md
