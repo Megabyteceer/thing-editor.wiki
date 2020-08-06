@@ -10,10 +10,10 @@
 ------------------------
 
 #### SceneLinkedRequest.fetch(owner : DisplayObject, url : String, resultFormat = "json", options : [Object])
-**Возвращаемый тип:** SceneLinkedPromise
+**Возвращаемый тип:** [SceneLinkedPromise](components.SceneLinkedPromise)
 
 Отправка HTTP запроса. Параметры **url** и **options**, полностью совпадают с параметрами стандартного *javascript* метода [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch), потому как именно он используется компонентом *SceneLinkedRequest* внутри.
-Возвращаемый SceneLinkedPromise в качестве результата передает данные, в формате *json*, *text*, *blob* или *arrayBuffer*, в зависимости от значения параметра **resultFormat**.
+Возвращаемый [SceneLinkedPromise](components.SceneLinkedPromise) в качестве результата передает данные, в формате *json*, *text*, *blob* или *arrayBuffer*, в зависимости от значения параметра **resultFormat**.
 
 ```javascript
 	import SceneLinkedRequest from "/thing-engine/js/components/scene-linked-request.js";
@@ -22,6 +22,10 @@
 	let r = SceneLinkedRequest.fetch(game.currentContainer, 'https://google.com', 'text')
 	.then((txt) => {
 		console.log(txt);  //use response as you want.
+	}).catch((error) => {
+		console.log('error');
+	}).finally(() => {
+		console.log('Promise was resolved, rejected, or deleted from scene before it was finished.');
 	});
 ```
 
@@ -29,14 +33,17 @@
 
 Параметром **owner** можно задать экранный объект, к которому будет привязан созданный запрос в качестве дочернего объекта. Если оставить этот параметр пустым, то созданный запрос будет привязан к [game.currentContainer]().
 
-Если *SceneLinkedRequest.fetch* метод вызван из [onShow](Custom-Components#onshow) метода сцены, и в качестве **owner** указан объект [game.currentFader](), то созданный запрос будет привязан к фейдеру, и сцена не начнет отображаться до тех пор, пока запрос не будет полностью выполнен.
+Если *SceneLinkedRequest.fetch* метод вызван из [onShow](Custom-Components#onshow) метода сцены, и в качестве **owner** указан объект [game.currentFader](), то созданный запрос будет привязан к фейдеру, и сцена не начнет отображаться до тех пор, пока запрос не будет полностью выполнен. Детальнее этот механизм описан в разделе [SceneLinkedPromise](components.SceneLinkedPromise).
+
+
 
 [<- Предыдущая страница](components.Spine)
 [Следующая страница ->](components.SceneLinkedPromise)
 
 Связанные темы:
 ----------------------------
-[Привязанный ко времени сцены игровой таймаут (Delay)]()
+[SceneLinkedPromise](components.SceneLinkedPromise)
+[Привязанный ко времени сцены игровой таймаут (Delay)](components.Delay)
 
 [Компоненты](Components-Overview)
 

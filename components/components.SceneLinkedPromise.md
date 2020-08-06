@@ -29,14 +29,15 @@
 	});
 	promise1.then((value) {
 		console.log(value);
-		// expected output: "foo"
+		// ожидаемый вывод: "foo"
 	});
 	promise1.catch((err) {
 		console.log(err);
-		// expected output: "error"
+		// ожидаемый вывод: "error"
 	});
 	promise1.finally(() {
-		console.log('Promise finished');
+		// SceneLinkedPromise был завершен, либо удален со сцены до того как он был завершен.
+		console.log('Promise finished or removed from scene before it was finished.');
 	});
 ```
 
