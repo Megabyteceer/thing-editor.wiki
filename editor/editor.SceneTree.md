@@ -73,10 +73,14 @@ _____________________________________________
 Удаляет выделенный объект, однако при этом, его дочерние объекты остаются на сцене на месте удаленного объекта. Глобальное положение дочерних объектов на игровом экране сохраняется неизменным.
 _____________________________________________
 
-##### ![Export selected](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/export-selected.png) - Export selected (Del)
+##### ![Export selected](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/export-selected.png) - Export selected
 
 Сохраняет выделенный объект в виде *png* изображения. Изображение имеет х4 размер, для того чтобы скомпенсировать возможные потери качества. Данная опция является экспериментальной.
+_____________________________________________
 
+##### ![Isolate selected](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/isolate-selected.png) - Isolate selected (Ctrl + I)
+
+Изолирует выделенный объект для удобного редактирования. Это бывает удобно в сложных сценах, для фокусировки на конкретном объекте. Другие объекты сцены скрываются до тех пор, пока не будет произведен выход из режима изоляции повторным нажатием данной кнопки.
 
 <a id="search-in-tree" class="anchor" href="#search-in-tree" aria-hidden="true"></a>
 Поиск по дереву сцены
