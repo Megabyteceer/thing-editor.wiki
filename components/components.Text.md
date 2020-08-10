@@ -47,7 +47,13 @@ _____________________________________________
 #### style.fill
 Тип: [String](Fields-Overview#String)
 
-Цвет заливки текста. Поле является оберткой для [pixi TextStyle.fill](https://pixijs.download/dev/docs/PIXI.TextStyle.html). Поддерживаются значения, корректные для CSS цвета. #FFFFFF, red, rgb(122,122,140).
+Цвет заливки текста. Поле является оберткой для [pixi TextStyle.fill](https://pixijs.download/dev/docs/PIXI.TextStyle.html). Поддерживаются значения, корректные для CSS цвета. #FFFFFF, red, rgb(122,122,140). Для использования градиентной заливки, добавьте несколько цветовых значений через запятую.
+_____________________________________________
+#### style.fillGradientStops
+Тип: [String](Fields-Overview#String)
+
+Данное поле управляет градиентом заливки [style.fill](#style.fill) и активируется в том случае, если в заливке указано более одного цветового компонента через запятую. Подробнее и градиентах в *PIXI* [pixi gradients](). Числовые значения в данном поле указываются через запятую.
+
 _____________________________________________
 #### style.strokeThickness
 Тип: [Number](Fields-Overview#Number)
@@ -110,6 +116,10 @@ _____________________________________________
 
 #### setAlign (*labelName* : [String](Fields-Overview#String))
 Данный метод позволяет установить способ выравнивания текстового поля. Данный метод введен для возможность управлять выравниванием поля в зависимости от ориентации игрового экрана, через [OrientationTrigger](components.OrientationTrigger) вызовом метода *setAlign* через поля [onPortrait](components.OrientationTrigger#onportrait), [onLandscape](components.OrientationTrigger#onlandscape).
+_____________________________________________
+#### setTextByPath (*path* : [String](Fields-Overview#String))
+Данный метод позволяет установить значение поля [text](#text), через [data-path](Fields-Overview#data-path) путь к переменной, значение которой будет взято в качестве целевого.
+_____________________________________________
 
 ------------------------
 

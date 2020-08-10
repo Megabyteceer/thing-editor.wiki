@@ -126,8 +126,14 @@ ______________________________________________
 
 Вызов этого метода эмулирует нажатие кнопки. Нажатие произойдет только в том случае, если свойство [isCanBePressed](components.Container#isCanBePressed) этой кнопки возвращает *true*. 
 
-
-
+______________________________________________
+#### Button.globalOnClick
+Статический глобальный обработчик нажатий кнопок. Данный метод введен для добавления трекинга действий игрока.
+```javascript
+Button.globalOnClick = (button, clickSource) => {
+	console.log('Event trace: button click, ' + button.name + '; ' + clickSource);
+};
+```
 
 [<- Предыдущая страница](components.MultilineText)
 [Следующая страница ->](components.Label)

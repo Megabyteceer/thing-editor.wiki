@@ -102,6 +102,16 @@ import {deepClone} from "thing-editor/js/engine/utils/utils.js";
 
 game.settings.setItem('itemName', deepClone(objectItem));
 ```
+
+______________________________________________
+#### Settings.globalOnChanged
+Статический глобальный обработчик изменений настроек. Данный метод введен для добавления трекинга действий игрока.
+```javascript
+Settings.globalOnChanged = (name, value) => {
+	console.log('Event trace: settings changed, ' + name + '; ' + value);
+};
+```
+
 _____________________________________________
 #### gameId : String
 

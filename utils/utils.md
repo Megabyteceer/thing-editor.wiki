@@ -77,6 +77,12 @@ import { stepToR } from "thing-engine/js/utils/utils.js";
 this.rotation = stepToR(this.rotation, 0, 1.0);
 ```
 
+_____________________________________________
+#### deepClone(val : any)
+**Возвращаемый тип:** any
+
+Создает точную копию объекта. Это метод полезен при сохранении объектов в хранилище игровых настроек [game.settings]();
+
 
 [<- Предыдущая страница](utils.Sound)
 [Следующая страница ->](Error-Messages)
