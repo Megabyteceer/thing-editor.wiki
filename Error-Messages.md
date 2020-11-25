@@ -459,10 +459,10 @@ _____________________________________________
 ###### 30021
 #### CANCELED label: ...; time: ...
 Данное сообщение является отладочным, и возникает когда в объекте [MovieClip](components.MovieClip), с включенным логированием [__logLevel](components.MovieClip#__loglevel), происходит отмена перехода на метку из-за перехода на другую метку (переход на метку перезатирается).
-
-
-
-
+_____________________________________________
+###### 30022
+#### vscode integration extension error.
+Ошибка возникает в том случае, когда редактор запущен с дополнительным параметром **vscode-integration** однако [VScode](https://code.visualstudio.com/download) не отвечает на запросы. Возможно что расширение [Thing-Editor integration](https://marketplace.visualstudio.com/items?itemName=VasiliyKostin.thing-editor-integration) не установлено, либо требуется перезапуск *vscode*. Если вы не используете *vscode* - удалите **vscode-integration** аргумент из адресной строки окна редактора.
 
 
 
