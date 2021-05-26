@@ -135,11 +135,11 @@ _____________________________________________
 
 Ищет родительский объект заданного типа.
 _____________________________________________
-### addFilter(filter : PIXI.filter)
+#### addFilter(filter : PIXI.filter)
 
 Добавляет фильтр в [filters](https://pixijs.download/dev/docs/PIXI.Container.html#filters) объекта. Этот метод используется в Thing-Editor для добавления эффекта обводки выделенным объектам.
 _____________________________________________
-### removeFilter(filter : PIXI.filter)
+#### removeFilter(filter : PIXI.filter)
 
 Удаляет фильтр из [filters](https://pixijs.download/dev/docs/PIXI.Container.html#filters) объекта.
 _____________________________________________

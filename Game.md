@@ -178,7 +178,7 @@ function myFunction() {
 
 Методы:
 ------------------------
-
+<a id="init" class="anchor" href="#init" aria-hidden="true"></a>
 #### init ( element : DOMElement = null, gameId : String = null, resourcesPath : String = '' )
 
 Инициализация игры.
@@ -222,6 +222,9 @@ _____________________________________________
 #### hideModal (displayObject : DisplayObject = null)
 Скрывает и удаляет модальный объект. Если параметр **displayObject** указан, то именно этот модальный объект будет удален, иначе - скрывается самый верхний из модальных объектов.
 _____________________________________________
+
+<a id="show-question" class="anchor" href="#show-question" 
+
 #### showQuestion (title : String, message : String, yesLabel : String = null, onYes : Function = null, noLabel = null, onNo = null, easyClose = true, prefab = 'ui/sure-question')
 **Возвращаемый тип:** DisplayObject
 Отображает текстовый модальный диалог, который может быть использован в качестве сообщения или вопроса игроку. Внешний вид определяется [префабом](Development-Basics#prefab), указанном в параметре *префаб*.

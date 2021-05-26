@@ -55,7 +55,7 @@ ______________________________________________
 #### SceneLinkedPromise.resolve(value : *)
 **Возвращаемый тип:** SceneLinkedPromise
 
-Метод работает аналогично стандартному методу javascript [Promise.resolve]()
+Метод работает аналогично стандартному методу javascript [Promise.resolve](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/resolve)
 ______________________________________________
 
 
