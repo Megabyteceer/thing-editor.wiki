@@ -462,7 +462,14 @@ _____________________________________________
 _____________________________________________
 ###### 30022
 #### vscode integration extension error.
-Ошибка возникает в том случае, когда редактор запущен с дополнительным параметром **vscode-integration** однако [VScode](https://code.visualstudio.com/download) не отвечает на запросы. Возможно что расширение [Thing-Editor integration](https://marketplace.visualstudio.com/items?itemName=VasiliyKostin.thing-editor-integration) не установлено, либо требуется перезапуск *vscode*. Если вы не используете *vscode* - удалите **vscode-integration** аргумент из адресной строки окна редактора.
+Ошибка возникает в том случае, когда [VScode](https://code.visualstudio.com/download) не отвечает на запросы. Возможно что расширение [Thing-Editor integration](https://marketplace.visualstudio.com/items?itemName=VasiliyKostin.thing-editor-integration) не установлено, либо требуется перезапуск *vscode*. Если вы не используете *vscode* - добавьте **no-vscode-integration** аргумент в строку запуска редактора:
+```
+node index.js no-vscode-integration
+```
+и если клиентская часть запускается отдельно - добавьте этот параметр в url:
+```
+http://127.0.0.1:32023/thing-editor/#no-vscode-integration
+```
 
 
 
