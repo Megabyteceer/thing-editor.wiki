@@ -200,7 +200,7 @@ export default class MyClass extends Container {
 	}
 
 	onRemove() {
-		**this.myObjectReference = null;**
+		this.myObjectReference = null; // clear reference here
 		super.onRemove();
 	}
 }
