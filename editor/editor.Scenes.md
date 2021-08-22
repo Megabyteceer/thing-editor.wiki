@@ -40,6 +40,6 @@ _____________________________________________
 ----------------------------
 [Интерфейс игрового редактора](editor.Overview)
 
-[метод showScene]()
+[метод showScene](Game#showscene-scenename-string-fadertype--string--faderdefault)
 
-[Вызов метода через onClick кнопки]()
+[Вызов метода через onClick кнопки](components.Button#onclick)

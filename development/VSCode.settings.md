@@ -19,7 +19,7 @@ node index.js n
 
 Рассчитывается, что все игровые проекты находятся в подпапке *games*, в которую устанавливается тестовый проект *thing-project-example*. При открытии проекта в игровом редакторе, в файл конфигурации *VSCode* автоматически добавляются настройки, которые скрывают остальные проекты из дерева файловой системы, чтобы их код не мешал разработке.
 
-Для подсветки [блоков условной компиляции]() рекомендуется установить расширение [blocks-highlighter](https://marketplace.visualstudio.com/items?itemName=VasiliyKostin.blocks-highlighter), разработанное специально для работы с thing-editor.
+Для подсветки [блоков условной компиляции](Custom-Components#tags) рекомендуется установить расширение [blocks-highlighter](https://marketplace.visualstudio.com/items?itemName=VasiliyKostin.blocks-highlighter), разработанное специально для работы с thing-editor.
 
 [<- Предыдущая страница](Fields-Overview)
 [Следующая страница ->](tileMapProcessor)
@@ -28,6 +28,6 @@ node index.js n
 ----------------------------
 [Общая информация для Javascript разработчика](Development-Basics)
 
-[Разработка Custom компонентов (игровых объектов)]()
+[Разработка Custom компонентов (игровых объектов)](Custom-Components)
 
 [VScode](https://code.visualstudio.com/download)

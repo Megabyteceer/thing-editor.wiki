@@ -5,6 +5,8 @@
 
 При клике по ошибке в [окне статуса](editor.Notifications), будет совершен автоматический переход к объекту сцены, и редактируемому полю, в котором проблема была обнаружена. При исправлении проблемы, ошибка не скрывается из окна статуса автоматически. Необходимо закрывать исправленные ошибки вручную.
 
+Отображение предупреждений, не являющихся критическими, можно отключить в настройкой проекта [__suspendWarnings]() в файле настроек [thing-project.json](ProjectSettings).
+
 Ошибки, не имеющие своего кода ошибки являются внутренними ошибками игрового редактора и сигнализируют об ошибке допущенной разработчиками Thing-Engine, либо о том, что разработчик использует недокументированные методы при разработке игры. Сообщить о таких ошибка вы можете а разделе [Issues](https://github.com/Megabyteceer/thing-editor/issues). Приложите полный текст сообщения об ошибке и информацию об ошибке из консоли браузера, включая стек вызовов, иначе исправление ошибки окажется затруднительным.
 
 Все ошибки выводят подробную информацию в консоль вывода DeveloperTools браузера (F12). Проверяйте консоль вывода при обнаружении любой непонятной ошибки.
@@ -335,6 +337,30 @@ _____________________________________________
 ###### 10069
 #### Attempt to override function in setValueByPath
 В метод [setValueByPath](utils#setvaluebypathpath--string-value--_this--object) был передан путь, указывающий на функцию, что с большой вероятностью является ошибкой. Thing-Editor не допускает затирания функций.
+_____________________________________________
+###### 10070
+#### Wrong "additionalContainers" entry: '...'
+Свойство [additionalContainers]() объекта [ClickOutsideTrigger](components.ClickOutsideTrigger), содержит путь, указывающий на значение, которое не является экранным объектом. Необходимо исправить, либо удалить неправильный путь. Возможно, что значение содержит лишнюю запятую.
+_____________________________________________
+###### 10071
+#### OrientationTrigger`s "handlerName" handler has value "this.update", but only "this.parent.update" is possible, and if OrientationTrigger is last children only.
+Иногда, при пересчете позиции элемента при смене размеров игрового экрана, требуется немедленный вызов [update](Custom-Components#update) метода, например для того, чтобы значения меток [Label]() применились без возможной видимой задержки в один кадр. Удобно реализовать такое поведение добавлением пустого [OrientationTrigger](components.OrientationTrigger), вызывающего [update](Custom-Components#update) метод в его [onPortrait](components.OrientationTrigger#onportrait) и [onLandscape](components.OrientationTrigger#onlandscape) обработчиках событий. Однако, вызов [update](Custom-Components#update) может иметь непредсказуемые результаты, если не для всех дочерних объектов контейнера успел отработать метод [_onRenderResize](Custom-Components#_onrenderresize). Для избежания возможных проблем, в Thing-Editor добавлено правило, по которому вызывать *update* из [OrientationTrigger](components.OrientationTrigger), можно только у родителя, и только если [OrientationTrigger](components.OrientationTrigger) является последним дочерним объектом в списке. Это правило никак не ограничивает применение триггера, и лишь избавляет разработчика от непредвиденного поведения объектов.
+_____________________________________________
+###### 10072
+#### OrientationTrigger`s "' + handlerName + '" handler has value "this.parent.update", but it is not last children of parent. Please move this OrientationTrigger to the end of the list.
+Подробно причины возникновения данной ошибки описаны в родственной ошибке [10071](#10071). В данном случае необходимо переместить [OrientationTrigger](components.OrientationTrigger) объект в конец списка дочерних объектов. Для этого воспользуйтесь кнопкой [Bring selected down](editor.SceneTree#---bring-selected-down) в окне [дерева сцены](editor.SceneTree).
+_____________________________________________
+###### 10073
+#### Promise is already finished.
+Данная ошибка сигнализирует о попытке вызвать [then](), [catch]() или [finally]() метод, для уже отработавшего [SceneLinkedPromise]() объекта. Для избежания подобных ошибок - добавляйте обработчики непосредственно в момент создания [SceneLinkedPromise]().
+_____________________________________________
+###### 10074
+#### Scenes remove() method should not be called. Use game.closeCurrentScene() method instead.
+*Thing-Editor* имеет специальный [механизм управления переходами между сценами](), прямое добавление и удаление сцен, как обычных экранных объектов не требуется. Используйте методы [game.closeCurrentScene](), [game.closeAllScenes](), [game.replaceScene]() для выхода из текущей сцены, вместо вызова метода *scene.remove()*.
+_____________________________________________
+###### 10075
+#### textTransform is set for label which shows numeric value. Please set it to "none" to avoid senseless processing.
+Числа не имеют заглавного и строчного написания, поэтому для меток отображающих чистые числовые значения - использование свойства [textTransform](), работающего с регистром тексте, лишено смысла. Установите значение этого свойства в *none*. Клик по ошибке перенесет фокус ввода на нужное поле.
 
 
 
@@ -405,7 +431,7 @@ _____________________________________________
 _____________________________________________
 ###### 30006
 #### Build errors: ...
-Данная ошибка говорит о наличии ошибок при сборке билда игры *webpack* сборщиком. Ошибки будут отображены в сообщении.
+Данная ошибка говорит о наличии ошибок при сборке билда игры [webpack](https://webpack.js.org/) сборщиком. Ошибки будут отображены в сообщении.
 
 Ошибки сборки могут возникать при неправильных настройках сборки, или ошибках в *javascript* коде игры.
 _____________________________________________
@@ -485,6 +511,16 @@ node index.js no-vscode-integration
 ```
 http://127.0.0.1:32023/thing-editor/#no-vscode-integration
 ```
+_____________________________________________
+###### 30023
+#### Object has zero scale and can not be moved without affecting children`s positions.
+Сообщение сигнализирует о попытке переместить контейнер с зажатой клавишей **Ctrl** ([подробнее](editor.Viewport#move-without-children). При этом сам контейнер, либо один из его родителей - имеет [scale.x](components.Container#scalex) либо [scale.y](components.Container#scaley) равные *0*, что делает невозможным расчет правильной глобальной позиции для его дочерних объектов. Необходимо либо временно установить контейнеру не нулевой масштаб, либо установить правильное значение свойству [__previewFrame](components.MovieClip#__previewframe), если контейнер имеет тип [MovieClip](components.MovieClip).
+_____________________________________________
+###### 30024
+#### Sound file '...' has no .wav version. Click to delete.
+Сообщение сигнализирует об обнаружении в папке *snd* звукового файла, имеющего тип отличный от *wav*. Что может привести к невозможности воспроизведения такого звука в финальном билде игры. Необходимо добавлять звуки в формате *wav*, все остальные необходимые форматы будут сгенерированы автоматически. [Подробнее](editor.Sounds#add-sounds)
+
+
 
 
 
@@ -774,7 +810,7 @@ _____________________________________________
 _____________________________________________
 ###### 40903
 #### Can not add NaN checking for property '...'. Please make this property configurable or add noNullCheck flag in it`s descriptor
-
+<a id="nan-checking" class="anchor" href="#nan-checking" aria-hidden="true"></a>
 Всем редактируемым свойствам, имеющим тип Number, автоматически добавляется проверка на присвоение нечислового значения. Ошибка 40903 возникает при неудачной попытке добавить такую проверку. Чтобы исправить ошибку необходимо сделать редактируемое поле конфигурируемым ([подробнее см. Object.defineProperty(), configurable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty)), либо отключить проверку, добавив флаг [noNullCheck](Fields-Overview#nonullcheck--boolean), если сделать свойство конфигурируемым невозможно.
 
 Пользовательская ошибка

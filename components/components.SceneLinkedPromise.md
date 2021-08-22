@@ -47,7 +47,7 @@
 
 ______________________________________________
 
-#### SceneLinkedPromise.all(array : Array<SceneLinkedPromise>)
+#### SceneLinkedPromise.all(array : Array\<SceneLinkedPromise\>)
 **Возвращаемый тип:** SceneLinkedPromise
 
 Метод работает аналогично стандартному методу javascript [Promise.all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
