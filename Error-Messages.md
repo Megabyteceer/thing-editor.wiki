@@ -5,7 +5,7 @@
 
 При клике по ошибке в [окне статуса](editor.Notifications), будет совершен автоматический переход к объекту сцены, и редактируемому полю, в котором проблема была обнаружена. При исправлении проблемы, ошибка не скрывается из окна статуса автоматически. Необходимо закрывать исправленные ошибки вручную.
 
-Отображение предупреждений, не являющихся критическими, можно отключить в настройкой проекта [__suspendWarnings]() в файле настроек [thing-project.json](ProjectSettings).
+Отображение предупреждений, не являющихся критическими, можно отключить в настройкой проекта [__suspendWarnings](ProjectSettings#__suspendwarnings--arraynumber) в файле настроек [thing-project.json](ProjectSettings).
 
 Ошибки, не имеющие своего кода ошибки являются внутренними ошибками игрового редактора и сигнализируют об ошибке допущенной разработчиками Thing-Engine, либо о том, что разработчик использует недокументированные методы при разработке игры. Сообщить о таких ошибка вы можете а разделе [Issues](https://github.com/Megabyteceer/thing-editor/issues). Приложите полный текст сообщения об ошибке и информацию об ошибке из консоли браузера, включая стек вызовов, иначе исправление ошибки окажется затруднительным.
 
@@ -340,11 +340,11 @@ _____________________________________________
 _____________________________________________
 ###### 10070
 #### Wrong "additionalContainers" entry: '...'
-Свойство [additionalContainers]() объекта [ClickOutsideTrigger](components.ClickOutsideTrigger), содержит путь, указывающий на значение, которое не является экранным объектом. Необходимо исправить, либо удалить неправильный путь. Возможно, что значение содержит лишнюю запятую.
+Свойство [additionalContainers](components.ClickOutsideTrigger#additionalcontainers) объекта [ClickOutsideTrigger](components.ClickOutsideTrigger), содержит путь, указывающий на значение, которое не является экранным объектом. Необходимо исправить, либо удалить неправильный путь. Возможно, что значение содержит лишнюю запятую.
 _____________________________________________
 ###### 10071
 #### OrientationTrigger`s "handlerName" handler has value "this.update", but only "this.parent.update" is possible, and if OrientationTrigger is last children only.
-Иногда, при пересчете позиции элемента при смене размеров игрового экрана, требуется немедленный вызов [update](Custom-Components#update) метода, например для того, чтобы значения меток [Label]() применились без возможной видимой задержки в один кадр. Удобно реализовать такое поведение добавлением пустого [OrientationTrigger](components.OrientationTrigger), вызывающего [update](Custom-Components#update) метод в его [onPortrait](components.OrientationTrigger#onportrait) и [onLandscape](components.OrientationTrigger#onlandscape) обработчиках событий. Однако, вызов [update](Custom-Components#update) может иметь непредсказуемые результаты, если не для всех дочерних объектов контейнера успел отработать метод [_onRenderResize](Custom-Components#_onrenderresize). Для избежания возможных проблем, в Thing-Editor добавлено правило, по которому вызывать *update* из [OrientationTrigger](components.OrientationTrigger), можно только у родителя, и только если [OrientationTrigger](components.OrientationTrigger) является последним дочерним объектом в списке. Это правило никак не ограничивает применение триггера, и лишь избавляет разработчика от непредвиденного поведения объектов.
+Иногда, при пересчете позиции элемента при смене размеров игрового экрана, требуется немедленный вызов [update](Custom-Components#update) метода, например для того, чтобы значения меток [Label](components.Label) применились без возможной видимой задержки в один кадр. Удобно реализовать такое поведение добавлением пустого [OrientationTrigger](components.OrientationTrigger), вызывающего [update](Custom-Components#update) метод в его [onPortrait](components.OrientationTrigger#onportrait) и [onLandscape](components.OrientationTrigger#onlandscape) обработчиках событий. Однако, вызов [update](Custom-Components#update) может иметь непредсказуемые результаты, если не для всех дочерних объектов контейнера успел отработать метод [_onRenderResize](Custom-Components#_onrenderresize). Для избежания возможных проблем, в Thing-Editor добавлено правило, по которому вызывать *update* из [OrientationTrigger](components.OrientationTrigger), можно только у родителя, и только если [OrientationTrigger](components.OrientationTrigger) является последним дочерним объектом в списке. Это правило никак не ограничивает применение триггера, и лишь избавляет разработчика от непредвиденного поведения объектов.
 _____________________________________________
 ###### 10072
 #### OrientationTrigger`s "' + handlerName + '" handler has value "this.parent.update", but it is not last children of parent. Please move this OrientationTrigger to the end of the list.
@@ -352,15 +352,15 @@ _____________________________________________
 _____________________________________________
 ###### 10073
 #### Promise is already finished.
-Данная ошибка сигнализирует о попытке вызвать [then](), [catch]() или [finally]() метод, для уже отработавшего [SceneLinkedPromise]() объекта. Для избежания подобных ошибок - добавляйте обработчики непосредственно в момент создания [SceneLinkedPromise]().
+Данная ошибка сигнализирует о попытке вызвать *then*, *catch* или *finally* метод, для уже отработавшего [SceneLinkedPromise](components.SceneLinkedPromise) объекта. Для избежания подобных ошибок - добавляйте обработчики непосредственно в момент создания [SceneLinkedPromise](components.SceneLinkedPromise).
 _____________________________________________
 ###### 10074
 #### Scenes remove() method should not be called. Use game.closeCurrentScene() method instead.
-*Thing-Editor* имеет специальный [механизм управления переходами между сценами](), прямое добавление и удаление сцен, как обычных экранных объектов не требуется. Используйте методы [game.closeCurrentScene](), [game.closeAllScenes](), [game.replaceScene]() для выхода из текущей сцены, вместо вызова метода *scene.remove()*.
+*Thing-Editor* имеет специальный [механизм управления переходами между сценами](Development-Basics#scenes-stack), прямое добавление и удаление сцен, как обычных экранных объектов не требуется. Используйте методы [game.closeCurrentScene](Game#closecurrentscene-fadertype--string--faderdefault), [game.closeAllScenes](Game#closeallscenes-fadertype--string--faderdefault), [game.replaceScene](Game#replacescene-scenename-string-fadertype--string--faderdefault) для выхода из текущей сцены, вместо вызова метода *scene.remove()*.
 _____________________________________________
 ###### 10075
 #### textTransform is set for label which shows numeric value. Please set it to "none" to avoid senseless processing.
-Числа не имеют заглавного и строчного написания, поэтому для меток отображающих чистые числовые значения - использование свойства [textTransform](), работающего с регистром тексте, лишено смысла. Установите значение этого свойства в *none*. Клик по ошибке перенесет фокус ввода на нужное поле.
+Числа не имеют заглавного и строчного написания, поэтому для меток отображающих чистые числовые значения - использование свойства [textTransform](components.Text#texttransform), работающего с регистром тексте, лишено смысла. Установите значение этого свойства в *none*. Клик по ошибке перенесет фокус ввода на нужное поле.
 
 
 
