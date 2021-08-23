@@ -48,15 +48,15 @@ _____________________________________________
 *(Обязательный атрибут описания редактируемого поля.)*
 Тип редактируемого поля.
 Допустимые значения:
-[Number](Fields-Overview#Number)
-[String](Fields-Overview#String)
-[Boolean](Fields-Overview#Boolean)
-['rect'](Fields-Overview#rect)
-['color'](Fields-Overview#color)
-['btn'](Fields-Overview#btn)
-['splitter'](Fields-Overview#splitter)
-['ref'](Fields-Overview#ref)
-['call'](Fields-Overview#call)
+[Number](Fields-Overview#Number),
+[String](Fields-Overview#String),
+[Boolean](Fields-Overview#Boolean),
+['rect'](Fields-Overview#rect),
+['color'](Fields-Overview#color),
+['btn'](Fields-Overview#btn),
+['splitter'](Fields-Overview#splitter),
+['ref'](Fields-Overview#ref),
+['call'](Fields-Overview#call),
 ['data-path'](Fields-Overview#data-path)
 
 Подробно эти типы описаны в разделе [Типы редактируемых полей](Fields-Overview#fields-types)
