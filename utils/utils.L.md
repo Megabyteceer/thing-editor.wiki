@@ -8,7 +8,7 @@ Thing-Engine поддерживает мультиязычность для ра
 Перед использованием модуля **L** (localization) в коде *javascript* необходимо импортировать его следующим образом:
 
 ```javascript
-import L from "thing-engine/js/utils/l.js";
+import L from "thing-editor/js/engine/utils/l.js";
 ```
 
 В [редакторе колбеков](editor.Properties#call) данный модуль доступен по пути **'game.L'**

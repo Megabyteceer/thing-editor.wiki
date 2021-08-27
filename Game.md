@@ -8,7 +8,7 @@
 Перед использованием модуля **game** в коде *javascript* необходимо импортировать его следующим образом:
 
 ```javascript
-import game from "thing-engine/js/game.js";
+import game from "thing-editor/js/engine/game.js";
 ```
 
 В [callback редакторе](editor.Properties#call) данный модуль доступен по пути **'game'**

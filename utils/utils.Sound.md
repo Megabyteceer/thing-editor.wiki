@@ -4,7 +4,7 @@
 Перед использованием модуля **Sound** в коде *javascript* необходимо импортировать его следующим образом:
 
 ```javascript
-import Sound from "thing-engine/js/utils/sound.js";
+import Sound from "thing-editor/js/engine/utils/sound.js";
 ```
 
 В [редакторе колбеков](editor.Properties#call) данный модуль доступен по пути **'Sound'**

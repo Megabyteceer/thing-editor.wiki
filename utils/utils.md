@@ -25,7 +25,7 @@ _____________________________________________
 Параметр **_this** является объектом, который будет взят в качестве корневого объекта, c которого начнется поиск функции, в случае, если *path* начинается с **'this.'**.
 ```javascript
 // пример использования
-import callByPath from "thing-engine/js/utils/call-by-path.js";
+import callByPath from "thing-editor/js/engine/utils/call-by-path.js";
 
 callByPath(this.myEditableCallbackPath, this);
 ```
@@ -39,7 +39,7 @@ _____________________________________________
 Параметр **_this** является объектом, который будет взят в качестве корневого объекта, c которого начнется поиск функции, в случае, если *path* начинается с **'this.'**.
 ```javascript
 // пример использования
-import getValueByPath from "thing-engine/js/utils/get-value-by-path.js";
+import getValueByPath from "thing-editor/js/engine/utils/get-value-by-path.js";
 
 this.text = getValueByPath(this.myEditableDataPath, this);
 ```
@@ -52,7 +52,7 @@ _____________________________________________
 Основное назначение данного метода - возможность установить значение переменной из ключевого кадра анимации или [onClick](components.Button#onClick) события кнопки. Подробнее см. [Callback редактор](editor.Properties#call)
 ```javascript
 // пример использования
-import setValueByPath from "thing-engine/js/utils/get-value-by-path.js";
+import setValueByPath from "thing-editor/js/engine/utils/get-value-by-path.js";
 
 this.text = setValueByPath(this.myEditableDataPath, this);
 ```
@@ -63,7 +63,7 @@ _____________________________________________
 Приближает некоторое числовое значение *value* к заданному целевому значению *targetValue* на заданный шаг *step*.
 
 ``` javascript
-import { stepTo } from "thing-engine/js/utils/utils.js";
+import { stepTo } from "thing-editor/js/engine/utils/utils.js";
 this.xSpeed = stepTo(this.xSpeed, 0, 1.0); // приблизить this.xSpeed к нулю на единицу.
 ```
 _____________________________________________
@@ -73,7 +73,7 @@ _____________________________________________
 Приближает угол *angle* заданный в радианах, к заданному целевому углу *targetAngle* в радианах, на заданный шаг *step* радиан. Отличие этого метода от [stepTo](#stepTo) в том, что 0 и 2 * PI (полная окружность) считаются одним и тем же углом, и приближение ведется к ближайшему от исходного угла. Метод удобен для поворота игрового объекта в некотором направлении по кратчайшему пути.
 
 ``` javascript
-import { stepToR } from "thing-engine/js/utils/utils.js";
+import { stepToR } from "thing-editor/js/engine/utils/utils.js";
 this.rotation = stepToR(this.rotation, 0, 1.0);
 ```
 

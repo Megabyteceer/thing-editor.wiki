@@ -11,7 +11,7 @@
 
 Пример использования:
 ```javascript
-import FlyText from "thing-engine/js/components/fly-text";
+import FlyText from "thing-editor/js/engine/components/fly-text";
 
 FlyText.flyText('My Flying Text', 300, 300);
 ```

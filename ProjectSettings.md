@@ -6,7 +6,7 @@
 
 В *javascript* доступ к настройкам проекта осуществляется следующим образом:
 ```javascript
-import game from "thing-engine/js/game.js";
+import game from "thing-editor/js/engine/game.js";
 
 console.log(game.projectDesc.title);
 ```

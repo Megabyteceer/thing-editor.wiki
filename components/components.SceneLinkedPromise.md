@@ -16,7 +16,7 @@
 Данный метод создает новый SceneLinkedPromise, привязанный к объекту сцены, переданному в качестве параметра **owner**. В параметр **executor** должна быть передана функция, принимающая два колбека resolve и reject, аналогично стандартному *Promise*.
 
 ```javascript
-	import SceneLinkedPromise from "/thing-engine/js/components/scene-linked-request.js";
+	import SceneLinkedPromise from "thing-editor/js/engine/components/scene-linked-request.js";
 
 	var promise1 = SceneLinkedPromise.promise(function(resolve, reject, promise) {
 		setTimeout(function() {

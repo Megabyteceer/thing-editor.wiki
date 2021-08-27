@@ -16,7 +16,7 @@
 Возвращаемый [SceneLinkedPromise](components.SceneLinkedPromise) в качестве результата передает данные, в формате *json*, *text*, *blob* или *arrayBuffer*, в зависимости от значения параметра **resultFormat**.
 
 ```javascript
-	import SceneLinkedRequest from "/thing-engine/js/components/scene-linked-request.js";
+	import SceneLinkedRequest from "thing-editor/js/engine/components/scene-linked-request.js";
 
 
 	let r = SceneLinkedRequest.fetch(game.currentContainer, 'https://google.com', 'text')

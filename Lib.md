@@ -4,7 +4,7 @@
 Перед использованием модуля **Lib** в коде *javascript* необходимо импортировать его следующим образом:
 
 ```javascript
-import Lib from "thing-engine/js/lib.js";
+import Lib from "thing-editor/js/engine/lib.js";
 ```
 
 ------------------------

@@ -31,7 +31,7 @@
 Параметром **container** можно задать экранный объект, к которому будет привязан созданный счетчик в качестве дочернего объекта. Если оставить этот параметр пустым, то созданный счетчик будет привязан к [game.currentContainer](Game#currentcontainer--displayobject).
 
 ```javascript
-	import Delay from "thing-engine/js/components/delay";
+	import Delay from "thing-editor/js/engine/components/delay";
 
 	function callback() {
 		console.log("Half of second has past.")
