@@ -33,7 +33,7 @@ _____________________________________________
 _____________________________________________
 ##### ![Move selected down](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/move-down.png) - Move selected down
 
-Перемещает выделенный объект внутри контейнера на один шаг (слой) выше.
+Перемещает выделенный объект внутри контейнера на один шаг (слой) ниже.
 _____________________________________________
 ##### ![Bring selected down](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/bring-down.png) - Bring selected down
 
