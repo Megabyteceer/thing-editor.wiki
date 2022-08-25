@@ -37,7 +37,7 @@ _____________________________________________
 _____________________________________________
 ##### ![Bring selected down](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/bring-down.png) - Bring selected down
 
-Перемещает выделенный объект в самый низ контейнера. При этом на игровом экране объект уходит на задний план, среди объектов, соседствующих с ним в контейнере.
+Перемещает выделенный объект в самый низ контейнера. При этом на игровом экране объект уходит на передний план, среди объектов, соседствующих с ним в контейнере.
 _____________________________________________
 ##### ![Copy selected in to clipboard](https://raw.githubusercontent.com/Megabyteceer/thing-editor/master/img/copy.png) - Copy selected in to clipboard (Ctrl + C)
 
